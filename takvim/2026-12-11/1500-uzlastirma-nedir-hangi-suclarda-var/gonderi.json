@@ -1,0 +1,49 @@
+{
+  "kicker": "Ceza Muhakemesi",
+  "title_lines": [
+    "*Uzlaştırma*",
+    "nedir, hangi",
+    "suçlarda var?"
+  ],
+  "subtitle": "CMK m.253: Şikâyete bağlı suçlarda ve kanunda sayılan bazı suçlarda uzlaştırma girişiminde bulunulur.",
+  "caption": "Uzlaştırma nedir, hangi suçlarda var? Şüpheli ile mağdurun uzlaşma yolu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Ne zaman?\n• Şikâyete bağlı suçlarda uzlaştırma girişiminde bulunulur.\n\n📌 Bazı örnekler\n• Basit kasten yaralama, taksirle yaralama.\n• Tehdidin birinci fıkrası, konut dokunulmazlığının ihlali.\n• Hırsızlık ve dolandırıcılık.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#uzlaştırma",
+    "#cezamuhakemesi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Uzlaştırma nedir, hangi suçlarda var?",
+    "excerpt": "Şikâyete bağlı suçlarda uzlaştırma girişiminde bulunulur. (CMK m.253)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Uzlaştırma*",
+    "nedir, hangi",
+    "suçlarda var?"
+  ],
+  "cover_teaser": "Şüpheli ile mağdurun uzlaşma yolu.",
+  "slides": [
+    {
+      "heading": "Ne zaman?",
+      "body": [
+        "*Şikâyete bağlı* suçlarda uzlaştırma girişiminde bulunulur."
+      ]
+    },
+    {
+      "heading": "Bazı örnekler",
+      "body": [
+        "Basit kasten yaralama, taksirle yaralama.",
+        "Tehdidin birinci fıkrası, konut dokunulmazlığının ihlali.",
+        "Hırsızlık ve dolandırıcılık."
+      ]
+    }
+  ]
+}

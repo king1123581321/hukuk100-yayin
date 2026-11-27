@@ -1,0 +1,49 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "*Meşru müdafaa*",
+    "ne zaman",
+    "kabul edilir?"
+  ],
+  "subtitle": "TCK m.25: Haksız saldırıyı o anda orantılı biçimde defetme zorunluluğuyla işlenen fiilde ceza verilmez.",
+  "caption": "Meşru müdafaa ne zaman kabul edilir? Kendini savunmanın sınırları. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• Kendine veya başkasına ait bir hakka yönelmiş haksız saldırı.\n• Saldırının gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olması.\n\n📌 Orantılılık\n• Saldırı o anda, hal ve koşullara göre orantılı biçimde defedilmelidir.\n• Bu şartlarda faile ceza verilmez.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#meşrumüdafaa",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Meşru müdafaa ne zaman kabul edilir?",
+    "excerpt": "Kendine veya başkasına ait bir hakka yönelmiş haksız saldırı. (TCK m.25)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Meşru müdafaa*",
+    "ne zaman",
+    "kabul edilir?"
+  ],
+  "cover_teaser": "Kendini savunmanın sınırları.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "Kendine veya başkasına ait *bir hakka yönelmiş haksız saldırı*.",
+        "Saldırının *gerçekleşen, gerçekleşmesi veya tekrarı muhakkak* olması."
+      ]
+    },
+    {
+      "heading": "Orantılılık",
+      "body": [
+        "Saldırı *o anda*, hal ve koşullara göre *orantılı biçimde* defedilmelidir.",
+        "Bu şartlarda faile *ceza verilmez*."
+      ]
+    }
+  ]
+}

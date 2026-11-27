@@ -1,0 +1,49 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Evdeki küçük",
+    "masrafları *kim*",
+    "ödeyecek?"
+  ],
+  "subtitle": "TBK m.317-318: Kiracı temizlik ve bakım giderlerini öder, diğer ayıpları gecikmeden bildirir.",
+  "caption": "Evdeki küçük masrafları kim ödeyecek? Temizlik ve bakım ile büyük ayıplar ayrı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kiracıya düşen\n• Olağan kullanım için gereken temizlik ve bakım giderleri.\n• Bu konuda yerel âdete de bakılır.\n\n📌 Bildirme borcu\n• Gidermekle yükümlü olmadığın ayıpları gecikmeden bildirmelisin.\n• Bildirmezsen doğan zarardan sorumlu olabilirsin.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiracı",
+    "#evsahibi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Evdeki küçük masrafları kim ödeyecek?",
+    "excerpt": "Olağan kullanım için gereken temizlik ve bakım giderleri. (TBK m.317-318)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Evdeki küçük",
+    "masrafları *kim*",
+    "ödeyecek?"
+  ],
+  "cover_teaser": "Temizlik ve bakım ile büyük ayıplar ayrı.",
+  "slides": [
+    {
+      "heading": "Kiracıya düşen",
+      "body": [
+        "Olağan kullanım için gereken *temizlik ve bakım giderleri*.",
+        "Bu konuda *yerel âdete* de bakılır."
+      ]
+    },
+    {
+      "heading": "Bildirme borcu",
+      "body": [
+        "Gidermekle yükümlü olmadığın ayıpları *gecikmeden bildirmelisin*.",
+        "Bildirmezsen doğan zarardan *sorumlu olabilirsin*."
+      ]
+    }
+  ]
+}

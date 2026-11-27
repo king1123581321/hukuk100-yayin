@@ -1,0 +1,49 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "*Yoksulluk nafakası*",
+    "kimlere",
+    "verilir?"
+  ],
+  "subtitle": "TMK m.175: Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla nafaka isteyebilir.",
+  "caption": "Yoksulluk nafakası kimlere verilir? Boşanma sonrası nafakanın şartları. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• Boşanma yüzünden yoksulluğa düşecek taraf isteyebilir.\n• İsteyenin kusuru daha ağır olmamalıdır.\n\n📌 Özellikler\n• Diğer tarafın mali gücü oranında ve süresiz olarak istenebilir.\n• Nafaka yükümlüsünün kusuru aranmaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#nafaka",
+    "#ailehukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Yoksulluk nafakası kimlere verilir?",
+    "excerpt": "Boşanma yüzünden yoksulluğa düşecek taraf isteyebilir. (TMK m.175)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Yoksulluk nafakası*",
+    "kimlere",
+    "verilir?"
+  ],
+  "cover_teaser": "Boşanma sonrası nafakanın şartları.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "Boşanma yüzünden *yoksulluğa düşecek* taraf isteyebilir.",
+        "İsteyenin kusuru *daha ağır olmamalıdır*."
+      ]
+    },
+    {
+      "heading": "Özellikler",
+      "body": [
+        "Diğer tarafın *mali gücü oranında* ve *süresiz* olarak istenebilir.",
+        "Nafaka yükümlüsünün kusuru aranmaz."
+      ]
+    }
+  ]
+}

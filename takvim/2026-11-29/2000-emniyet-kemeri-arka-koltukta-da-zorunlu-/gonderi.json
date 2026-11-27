@@ -1,0 +1,48 @@
+{
+  "kicker": "Trafik Hukuku",
+  "title_lines": [
+    "*Emniyet kemeri*",
+    "arka koltukta da",
+    "zorunlu mu?"
+  ],
+  "subtitle": "KTK m.78: Sürücü ve yolcuların emniyet kemeri ve koruyucu sistemleri usulüne uygun kullanması zorunludur.",
+  "caption": "Emniyet kemeri arka koltukta da zorunlu mu? 2026 değişikliğiyle madde yenilendi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Zorunluluk\n• Sürüş sırasında sürücü ve yolcular için emniyet kemeri, kask/koruma gözlüğü ve çocuk bağlama sistemi zorunludur.\n\n📌 Usulüne uygun kullanım\n• Sistemi usulüne uygun kullanmayan da kullanmamış sayılır.\n• İhlalde sürücüye/yolcuya idari para cezası uygulanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#emniyetkemeri",
+    "#trafik",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Emniyet kemeri arka koltukta da zorunlu mu?",
+    "excerpt": "KTK m.78: Sürücü ve yolcuların emniyet kemeri ve koruyucu sistemleri usulüne uygun kullanması zorunludur.",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Emniyet kemeri*",
+    "arka koltukta da",
+    "zorunlu mu?"
+  ],
+  "cover_teaser": "2026 değişikliğiyle madde yenilendi.",
+  "slides": [
+    {
+      "heading": "Zorunluluk",
+      "body": [
+        "Sürüş sırasında *sürücü ve yolcular* için emniyet kemeri, kask/koruma gözlüğü ve *çocuk bağlama sistemi* zorunludur."
+      ]
+    },
+    {
+      "heading": "Usulüne uygun kullanım",
+      "body": [
+        "Sistemi *usulüne uygun kullanmayan* da kullanmamış sayılır.",
+        "İhlalde sürücüye/yolcuya idari para cezası uygulanır."
+      ]
+    }
+  ]
+}

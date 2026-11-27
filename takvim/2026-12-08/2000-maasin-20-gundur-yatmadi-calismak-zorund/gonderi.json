@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Maaşın *20 gündür*",
+    "yatmadı, çalışmak",
+    "zorunda mısın?"
+  ],
+  "subtitle": "İş K. m.34: Ücreti yirmi gün içinde ödenmeyen işçi iş görme borcunu yerine getirmekten kaçınabilir.",
+  "caption": "Maaşın 20 gündür yatmadı, çalışmak zorunda mısın? Ücreti ödenmeyen işçinin hakkı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Ücret, ödeme gününden itibaren 20 gün içinde mücbir sebep dışında ödenmezse işçi çalışmaktan kaçınabilir.\n\n📌 Koruma\n• Bu nedenle işçinin sözleşmesi feshedilemez.\n• Geciken ücrete mevduata uygulanan en yüksek faiz uygulanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#maaş",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Maaşın 20 gündür yatmadı, çalışmak zorunda mısın?",
+    "excerpt": "Ücret, ödeme gününden itibaren 20 gün içinde mücbir sebep dışında ödenmezse işçi çalışmaktan kaçınabilir. (İş K. m.34)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Maaşın *20 gündür*",
+    "yatmadı, çalışmak",
+    "zorunda mısın?"
+  ],
+  "cover_teaser": "Ücreti ödenmeyen işçinin hakkı.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Ücret, ödeme gününden itibaren *20 gün içinde* mücbir sebep dışında ödenmezse işçi *çalışmaktan kaçınabilir*."
+      ]
+    },
+    {
+      "heading": "Koruma",
+      "body": [
+        "Bu nedenle işçinin sözleşmesi *feshedilemez*.",
+        "Geciken ücrete *mevduata uygulanan en yüksek faiz* uygulanır."
+      ]
+    }
+  ]
+}

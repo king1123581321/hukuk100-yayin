@@ -1,0 +1,49 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Evde sonradan",
+    "*arıza* çıktı,",
+    "ne isteyebilirsin?"
+  ],
+  "subtitle": "TBK m.305: Kiralanan sonradan ayıplı duruma gelirse kiracı giderme, indirim veya tazminat isteyebilir.",
+  "caption": "Evde sonradan arıza çıktı, ne isteyebilirsin? Kiracının seçimlik hakları kanunda sayılı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Sonradan ortaya çıkan ayıp\n• Ayıbın giderilmesini isteyebilirsin.\n• Kiradan ayıpla orantılı indirim isteyebilirsin.\n• Zararının giderilmesini isteyebilirsin.\n\n📌 Önemli ayıp\n• Ayıp önemliyse kiracının fesih hakkı saklıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiracıhakları",
+    "#ayıp",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Evde sonradan arıza çıktı, ne isteyebilirsin?",
+    "excerpt": "Ayıbın giderilmesini isteyebilirsin. (TBK m.305)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Evde sonradan",
+    "*arıza* çıktı,",
+    "ne isteyebilirsin?"
+  ],
+  "cover_teaser": "Kiracının seçimlik hakları kanunda sayılı.",
+  "slides": [
+    {
+      "heading": "Sonradan ortaya çıkan ayıp",
+      "body": [
+        "Ayıbın *giderilmesini* isteyebilirsin.",
+        "Kiradan ayıpla *orantılı indirim* isteyebilirsin.",
+        "*Zararının giderilmesini* isteyebilirsin."
+      ]
+    },
+    {
+      "heading": "Önemli ayıp",
+      "body": [
+        "Ayıp önemliyse kiracının *fesih hakkı* saklıdır."
+      ]
+    }
+  ]
+}

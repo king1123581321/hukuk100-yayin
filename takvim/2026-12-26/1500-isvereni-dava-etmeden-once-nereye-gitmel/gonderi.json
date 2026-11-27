@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "İşvereni dava",
+    "etmeden önce",
+    "*nereye* gitmelisin?"
+  ],
+  "subtitle": "İş Mahkemeleri K. m.3: İşçi ve işveren alacağı ile işe iade davalarında arabulucuya başvuru dava şartıdır.",
+  "caption": "İşvereni dava etmeden önce nereye gitmelisin? İş davalarında arabuluculuk dava şartı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Zorunlu arabuluculuk\n• İşçi/işveren alacağı ve tazminatı ile işe iade davalarında önce arabulucuya başvurulmalıdır.\n\n📌 Başvurmadan dava\n• Arabulucuya başvurulmadan açılan dava usulden reddedilir.\n• Anlaşmama tutanağı dava dilekçesine eklenir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#arabuluculuk",
+    "#işhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İşvereni dava etmeden önce nereye gitmelisin?",
+    "excerpt": "İşçi/işveren alacağı ve tazminatı ile işe iade davalarında önce arabulucuya başvurulmalıdır. (İş Mahkemeleri K. m.3)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İşvereni dava",
+    "etmeden önce",
+    "*nereye* gitmelisin?"
+  ],
+  "cover_teaser": "İş davalarında arabuluculuk dava şartı.",
+  "slides": [
+    {
+      "heading": "Zorunlu arabuluculuk",
+      "body": [
+        "İşçi/işveren alacağı ve tazminatı ile *işe iade* davalarında önce *arabulucuya* başvurulmalıdır."
+      ]
+    },
+    {
+      "heading": "Başvurmadan dava",
+      "body": [
+        "Arabulucuya başvurulmadan açılan dava *usulden reddedilir*.",
+        "Anlaşmama tutanağı dava dilekçesine eklenir."
+      ]
+    }
+  ]
+}

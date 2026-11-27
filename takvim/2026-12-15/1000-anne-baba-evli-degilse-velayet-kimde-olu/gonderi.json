@@ -1,0 +1,47 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "Anne baba",
+    "evli değilse velayet",
+    "*kimde* olur?"
+  ],
+  "subtitle": "TMK m.337: Ana ve baba evli değilse velayet anaya aittir.",
+  "caption": "Anne baba evli değilse velayet kimde olur? Evlilik dışı doğan çocukta kural. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Ana ve baba evli değilse velayet anaya aittir.\n\n📌 Ana velayeti kullanamıyorsa\n• Ana küçük, kısıtlı, ölmüş ya da velayet kendisinden alınmışsa hâkim, çocuğun menfaatine göre vasi atar veya velayeti babaya verir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#velayet",
+    "#çocukhakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Anne baba evli değilse velayet kimde olur?",
+    "excerpt": "Ana ve baba evli değilse velayet anaya aittir. (TMK m.337)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Anne baba",
+    "evli değilse velayet",
+    "*kimde* olur?"
+  ],
+  "cover_teaser": "Evlilik dışı doğan çocukta kural.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Ana ve baba evli değilse *velayet anaya* aittir."
+      ]
+    },
+    {
+      "heading": "Ana velayeti kullanamıyorsa",
+      "body": [
+        "Ana küçük, kısıtlı, ölmüş ya da velayet kendisinden alınmışsa hâkim, *çocuğun menfaatine göre* vasi atar veya velayeti babaya verir."
+      ]
+    }
+  ]
+}

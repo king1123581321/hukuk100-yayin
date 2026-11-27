@@ -1,0 +1,49 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Kira sözleşmesi",
+    "*yazılı* olmak",
+    "zorunda mı?"
+  ],
+  "subtitle": "TBK m.12: Sözleşmeler, kanunda aksi öngörülmedikçe hiçbir şekle bağlı değildir.",
+  "caption": "Kira sözleşmesi yazılı olmak zorunda mı? Sözlü kira da geçerli mi? 👉 Kaydır, 2 adımda öğren.\n\n📌 Şekil serbestisi\n• Kanunda aksi yoksa sözleşmeler hiçbir şekle bağlı değildir.\n• Kira sözleşmesi için özel bir geçerlilik şekli öngörülmemiştir.\n\n📌 Peki neden yazılı?\n• Kira bedeli, süre ve şartlar yazılıysa uyuşmazlıkta göstermek kolaylaşır.\n• Fesih bildirimi gibi bazı işlemler ise yazılı yapılmalıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kirasözleşmesi",
+    "#kirahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kira sözleşmesi yazılı olmak zorunda mı?",
+    "excerpt": "Kanunda aksi yoksa sözleşmeler hiçbir şekle bağlı değildir. (TBK m.12)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kira sözleşmesi",
+    "*yazılı* olmak",
+    "zorunda mı?"
+  ],
+  "cover_teaser": "Sözlü kira da geçerli mi?",
+  "slides": [
+    {
+      "heading": "Şekil serbestisi",
+      "body": [
+        "Kanunda aksi yoksa sözleşmeler *hiçbir şekle bağlı değildir*.",
+        "Kira sözleşmesi için özel bir geçerlilik şekli öngörülmemiştir."
+      ]
+    },
+    {
+      "heading": "Peki neden yazılı?",
+      "body": [
+        "Kira bedeli, süre ve şartlar yazılıysa *uyuşmazlıkta göstermek* kolaylaşır.",
+        "Fesih bildirimi gibi bazı işlemler ise yazılı yapılmalıdır."
+      ]
+    }
+  ]
+}

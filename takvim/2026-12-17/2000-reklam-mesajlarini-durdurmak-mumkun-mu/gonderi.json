@@ -1,0 +1,48 @@
+{
+  "kicker": "Dijital Haklar",
+  "title_lines": [
+    "Reklam mesajlarını",
+    "*durdurmak*",
+    "mümkün mü?"
+  ],
+  "subtitle": "6563 s. K. m.8: Alıcı ticari iletileri gerekçesiz reddedebilir; gönderim üç iş günü içinde durdurulur.",
+  "caption": "Reklam mesajlarını durdurmak mümkün mü? Ret hakkı gerekçe istemez. 👉 Kaydır, 2 adımda öğren.\n\n📌 Ret hakkı\n• Ticari iletileri dilediğin zaman, gerekçe göstermeden reddedebilirsin.\n• Ret, kolay ve ücretsiz iletilebilmelidir.\n\n📌 Süre\n• Talebin ulaşmasından sonra gönderici 3 iş günü içinde iletiyi durdurur.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#ticariileti",
+    "#dijitalhaklar",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Reklam mesajlarını durdurmak mümkün mü?",
+    "excerpt": "Ticari iletileri dilediğin zaman, gerekçe göstermeden reddedebilirsin. (6563 s. K. m.8)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Reklam mesajlarını",
+    "*durdurmak*",
+    "mümkün mü?"
+  ],
+  "cover_teaser": "Ret hakkı gerekçe istemez.",
+  "slides": [
+    {
+      "heading": "Ret hakkı",
+      "body": [
+        "Ticari iletileri *dilediğin zaman*, gerekçe göstermeden reddedebilirsin.",
+        "Ret, *kolay ve ücretsiz* iletilebilmelidir."
+      ]
+    },
+    {
+      "heading": "Süre",
+      "body": [
+        "Talebin ulaşmasından sonra gönderici *3 iş günü içinde* iletiyi durdurur."
+      ]
+    }
+  ]
+}

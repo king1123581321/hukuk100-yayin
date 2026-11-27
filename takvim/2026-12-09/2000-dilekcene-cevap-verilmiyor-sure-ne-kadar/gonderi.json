@@ -1,0 +1,48 @@
+{
+  "kicker": "İdare Hukuku",
+  "title_lines": [
+    "Dilekçene",
+    "*cevap verilmiyor*,",
+    "süre ne kadar?"
+  ],
+  "subtitle": "Dilekçe Hakkı K. m.7: Başvurulara en geç otuz gün içinde gerekçeli olarak cevap verilir.",
+  "caption": "Dilekçene cevap verilmiyor, süre ne kadar? Dilekçe hakkının süresi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Yetkili makamlara yapılan başvuruların sonucu ya da işlemin aşaması hakkında en geç 30 gün içinde gerekçeli cevap verilir.\n\n📌 Kimler?\n• Türk vatandaşları ve Türkiye'de ikamet eden yabancılar.\n• Kendileri veya kamu ile ilgili dilek ve şikâyetler için.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#dilekçehakkı",
+    "#vatandaşlık",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3071&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Dilekçene cevap verilmiyor, süre ne kadar?",
+    "excerpt": "Dilekçe Hakkı K. m.7: Başvurulara en geç otuz gün içinde gerekçeli olarak cevap verilir.",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Dilekçene",
+    "*cevap verilmiyor*,",
+    "süre ne kadar?"
+  ],
+  "cover_teaser": "Dilekçe hakkının süresi.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Yetkili makamlara yapılan başvuruların sonucu ya da işlemin aşaması hakkında *en geç 30 gün içinde* gerekçeli cevap verilir."
+      ]
+    },
+    {
+      "heading": "Kimler?",
+      "body": [
+        "Türk vatandaşları ve Türkiye'de ikamet eden yabancılar.",
+        "Kendileri veya *kamu ile ilgili* dilek ve şikâyetler için."
+      ]
+    }
+  ]
+}

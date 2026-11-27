@@ -1,0 +1,47 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Yeni aldığın",
+    "*evde* kusur çıktı,",
+    "süren ne kadar?"
+  ],
+  "subtitle": "TKHK m.12: Konut veya tatil amaçlı taşınmazlarda ayıp sorumluluğu teslimden itibaren beş yıldır.",
+  "caption": "Yeni aldığın evde kusur çıktı, süren ne kadar? Konutta ayıp süresi daha uzun. 👉 Kaydır, 2 adımda öğren.\n\n📌 5 yıl\n• Konut veya tatil amaçlı taşınmazlarda sorumluluk süresi teslimden itibaren 5 yıldır.\n\n📌 Hile varsa\n• Ayıp ağır kusur ya da hile ile gizlenmişse zamanaşımı uygulanmaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#konut",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Yeni aldığın evde kusur çıktı, süren ne kadar?",
+    "excerpt": "Konut veya tatil amaçlı taşınmazlarda sorumluluk süresi teslimden itibaren 5 yıldır. (TKHK m.12)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Yeni aldığın",
+    "*evde* kusur çıktı,",
+    "süren ne kadar?"
+  ],
+  "cover_teaser": "Konutta ayıp süresi daha uzun.",
+  "slides": [
+    {
+      "heading": "5 yıl",
+      "body": [
+        "Konut veya tatil amaçlı taşınmazlarda sorumluluk süresi *teslimden itibaren 5 yıldır*."
+      ]
+    },
+    {
+      "heading": "Hile varsa",
+      "body": [
+        "Ayıp ağır kusur ya da hile ile gizlenmişse *zamanaşımı uygulanmaz*."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kicker": "Miras Hukuku",
+  "title_lines": [
+    "Sağ kalan eşin",
+    "*miras payı*",
+    "ne kadar?"
+  ],
+  "subtitle": "TMK m.499: Sağ kalan eş, birlikte bulunduğu zümreye göre dörtte bir, yarı veya dörtte üç pay alır.",
+  "caption": "Sağ kalan eşin miras payı ne kadar? Eşin payı birlikte olduğu zümreye göre değişir. 👉 Kaydır, 2 adımda öğren.\n\n📌 Oranlar\n• Çocuklarla birlikte: dörtte bir\n• Ana-baba zümresiyle: yarı\n• Büyükanne-büyükbaba zümresiyle: dörtte üç\n\n📌 Hiçbiri yoksa\n• Bunlar da yoksa mirasın tamamı eşe kalır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#miras",
+    "#eş",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Sağ kalan eşin miras payı ne kadar?",
+    "excerpt": "Çocuklarla birlikte: dörtte bir (TMK m.499)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Sağ kalan eşin",
+    "*miras payı*",
+    "ne kadar?"
+  ],
+  "cover_teaser": "Eşin payı birlikte olduğu zümreye göre değişir.",
+  "slides": [
+    {
+      "heading": "Oranlar",
+      "body": [
+        "Çocuklarla birlikte: *dörtte bir*",
+        "Ana-baba zümresiyle: *yarı*",
+        "Büyükanne-büyükbaba zümresiyle: *dörtte üç*"
+      ]
+    },
+    {
+      "heading": "Hiçbiri yoksa",
+      "body": [
+        "Bunlar da yoksa mirasın *tamamı* eşe kalır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Dijital Haklar",
+  "title_lines": [
+    "İzin vermediğin",
+    "*reklam SMS'leri*",
+    "gönderilebilir mi?"
+  ],
+  "subtitle": "6563 s. K. m.6: Ticari elektronik iletiler alıcıya ancak önceden onayı alınarak gönderilebilir.",
+  "caption": "İzin vermediğin reklam SMS'leri gönderilebilir mi? Ticari iletiler kural olarak onaya bağlı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Önceden onay\n• Ticari elektronik iletiler alıcıya ancak önceden onayı alınarak gönderilebilir.\n\n📌 İstisna\n• Bilgilerini kendin verdiysen aldığın hizmetle ilgili değişiklik, kullanım ve bakım iletileri için ayrıca onay aranmaz.\n• Esnaf ve tacirlere onaysız gönderilebilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#ticariileti",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İzin vermediğin reklam SMS'leri gönderilebilir mi?",
+    "excerpt": "Ticari elektronik iletiler alıcıya ancak önceden onayı alınarak gönderilebilir. (6563 s. K. m.6)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İzin vermediğin",
+    "*reklam SMS'leri*",
+    "gönderilebilir mi?"
+  ],
+  "cover_teaser": "Ticari iletiler kural olarak onaya bağlı.",
+  "slides": [
+    {
+      "heading": "Önceden onay",
+      "body": [
+        "Ticari elektronik iletiler alıcıya ancak *önceden onayı alınarak* gönderilebilir."
+      ]
+    },
+    {
+      "heading": "İstisna",
+      "body": [
+        "Bilgilerini kendin verdiysen aldığın hizmetle ilgili *değişiklik, kullanım ve bakım* iletileri için ayrıca onay aranmaz.",
+        "Esnaf ve tacirlere onaysız gönderilebilir."
+      ]
+    }
+  ]
+}

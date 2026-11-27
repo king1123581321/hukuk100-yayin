@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Komşuları rahatsız",
+    "eden kiracı",
+    "*çıkarılabilir* mi?"
+  ],
+  "subtitle": "TBK m.316: Kiracı kiralananı özenle kullanmak ve komşulara gerekli saygıyı göstermekle yükümlüdür.",
+  "caption": "Komşuları rahatsız eden kiracı çıkarılabilir mi? Özen ve saygı borcu kanunda yazılı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kiracının borcu\n• Kiralananı özenle kullanmak ve komşulara saygı göstermek.\n\n📌 Aykırılıkta\n• Konut ve çatılı işyerinde kiraya veren en az 30 gün süre vererek yazılı ihtar eder.\n• Ağır durumlarda yazılı bildirimle hemen fesih mümkündür.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#komşuhukuku",
+    "#kiracı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Komşuları rahatsız eden kiracı çıkarılabilir mi?",
+    "excerpt": "Kiralananı özenle kullanmak ve komşulara saygı göstermek. (TBK m.316)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Komşuları rahatsız",
+    "eden kiracı",
+    "*çıkarılabilir* mi?"
+  ],
+  "cover_teaser": "Özen ve saygı borcu kanunda yazılı.",
+  "slides": [
+    {
+      "heading": "Kiracının borcu",
+      "body": [
+        "Kiralananı *özenle kullanmak* ve komşulara *saygı göstermek*."
+      ]
+    },
+    {
+      "heading": "Aykırılıkta",
+      "body": [
+        "Konut ve çatılı işyerinde kiraya veren *en az 30 gün* süre vererek yazılı ihtar eder.",
+        "Ağır durumlarda yazılı bildirimle *hemen fesih* mümkündür."
+      ]
+    }
+  ]
+}

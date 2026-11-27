@@ -1,0 +1,48 @@
+{
+  "kicker": "İdare Hukuku",
+  "title_lines": [
+    "Bilgi edinme",
+    "başvurusuna",
+    "*ne zaman* cevap gelir?"
+  ],
+  "subtitle": "Bilgi Edinme K. m.11: Kurumlar istenen bilgi veya belgeye erişimi onbeş iş günü içinde sağlar.",
+  "caption": "Bilgi edinme başvurusuna ne zaman cevap gelir? Kanundaki süreler iş günüyle hesaplanır. 👉 Kaydır, 2 adımda öğren.\n\n📌 Genel süre\n• Kurum, istenen bilgi veya belgeye erişimi 15 iş günü içinde sağlar.\n\n📌 Uzatma\n• Başka birim veya kurum görüşü gerekiyorsa süre 30 iş günüdür.\n• Uzatma ve gerekçesi 15 günlük süre bitmeden yazılı bildirilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#bilgiedinme",
+    "#cimer",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4982&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Bilgi edinme başvurusuna ne zaman cevap gelir?",
+    "excerpt": "Kurum, istenen bilgi veya belgeye erişimi 15 iş günü içinde sağlar. (Bilgi Edinme K. m.11)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Bilgi edinme",
+    "başvurusuna",
+    "*ne zaman* cevap gelir?"
+  ],
+  "cover_teaser": "Kanundaki süreler iş günüyle hesaplanır.",
+  "slides": [
+    {
+      "heading": "Genel süre",
+      "body": [
+        "Kurum, istenen bilgi veya belgeye erişimi *15 iş günü içinde* sağlar."
+      ]
+    },
+    {
+      "heading": "Uzatma",
+      "body": [
+        "Başka birim veya kurum görüşü gerekiyorsa süre *30 iş günü*dür.",
+        "Uzatma ve gerekçesi *15 günlük süre bitmeden* yazılı bildirilir."
+      ]
+    }
+  ]
+}

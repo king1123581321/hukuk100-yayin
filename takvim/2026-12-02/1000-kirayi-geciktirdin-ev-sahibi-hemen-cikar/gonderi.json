@@ -1,0 +1,49 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Kirayı geciktirdin,",
+    "ev sahibi *hemen*",
+    "çıkarabilir mi?"
+  ],
+  "subtitle": "TBK m.315: Konut ve çatılı işyeri kiralarında kiracıya verilecek süre en az otuz gündür.",
+  "caption": "Kirayı geciktirdin, ev sahibi hemen çıkarabilir mi? Önce yazılı süre verilmesi gerekiyor. 👉 Kaydır, 2 adımda öğren.\n\n📌 Yazılı süre şart\n• Kiraya veren önce yazılı olarak süre verir ve ödenmezse feshedeceğini bildirir.\n\n📌 Süre ne kadar?\n• Genel kural: en az 10 gün.\n• Konut ve çatılı işyerinde: en az 30 gün.\n• Süre, bildirimi izleyen günden işlemeye başlar.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiracıhakları",
+    "#tahliye",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kirayı geciktirdin, ev sahibi hemen çıkarabilir mi?",
+    "excerpt": "Kiraya veren önce yazılı olarak süre verir ve ödenmezse feshedeceğini bildirir. (TBK m.315)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kirayı geciktirdin,",
+    "ev sahibi *hemen*",
+    "çıkarabilir mi?"
+  ],
+  "cover_teaser": "Önce yazılı süre verilmesi gerekiyor.",
+  "slides": [
+    {
+      "heading": "Yazılı süre şart",
+      "body": [
+        "Kiraya veren önce *yazılı olarak süre verir* ve ödenmezse feshedeceğini bildirir."
+      ]
+    },
+    {
+      "heading": "Süre ne kadar?",
+      "body": [
+        "Genel kural: *en az 10 gün*.",
+        "Konut ve çatılı işyerinde: *en az 30 gün*.",
+        "Süre, bildirimi izleyen günden işlemeye başlar."
+      ]
+    }
+  ]
+}

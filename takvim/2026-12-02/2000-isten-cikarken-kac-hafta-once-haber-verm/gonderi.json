@@ -1,0 +1,51 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "İşten çıkarken",
+    "*kaç hafta önce*",
+    "haber vermelisin?"
+  ],
+  "subtitle": "İş K. m.17: Belirsiz süreli iş sözleşmesinin feshinden önce kıdeme göre bildirim yapılması gerekir.",
+  "caption": "İşten çıkarken kaç hafta önce haber vermelisin? Bildirim (ihbar) süreleri kıdeme göre değişir. 👉 Kaydır, 2 adımda öğren.\n\n📌 Bildirim süreleri\n• 0-6 ay: 2 hafta\n• 6 ay-1,5 yıl: 4 hafta\n• 1,5-3 yıl: 6 hafta\n• 3 yıldan fazla: 8 hafta\n\n📌 Uymazsan\n• Bu süreler asgaridir, sözleşmeyle artırılabilir.\n• Uymayan taraf bildirim süresine ilişkin ücret tutarında tazminat öder.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#ihbarsüresi",
+    "#işhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İşten çıkarken kaç hafta önce haber vermelisin?",
+    "excerpt": "0-6 ay: 2 hafta (İş K. m.17)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İşten çıkarken",
+    "*kaç hafta önce*",
+    "haber vermelisin?"
+  ],
+  "cover_teaser": "Bildirim (ihbar) süreleri kıdeme göre değişir.",
+  "slides": [
+    {
+      "heading": "Bildirim süreleri",
+      "body": [
+        "0-6 ay: *2 hafta*",
+        "6 ay-1,5 yıl: *4 hafta*",
+        "1,5-3 yıl: *6 hafta*",
+        "3 yıldan fazla: *8 hafta*"
+      ]
+    },
+    {
+      "heading": "Uymazsan",
+      "body": [
+        "Bu süreler asgaridir, sözleşmeyle artırılabilir.",
+        "Uymayan taraf *bildirim süresine ilişkin ücret* tutarında tazminat öder."
+      ]
+    }
+  ]
+}

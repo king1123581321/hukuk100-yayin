@@ -1,0 +1,50 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Öğle arası",
+    "*kaç dakika*",
+    "olmalı?"
+  ],
+  "subtitle": "İş K. m.68: Günlük çalışma süresine göre en az 15 dakika, yarım saat veya bir saat ara dinlenmesi verilir.",
+  "caption": "Öğle arası kaç dakika olmalı? Ara dinlenmesi günlük süreye göre değişir. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süreler\n• 4 saate kadar işlerde: 15 dakika\n• 4-7,5 saat arası: yarım saat\n• 7,5 saatten fazla: 1 saat\n\n📌 Dikkat\n• Bu süreler asgaridir ve kural olarak aralıksız verilir.\n• Ara dinlenmesi çalışma süresinden sayılmaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#aradinlenmesi",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Öğle arası kaç dakika olmalı?",
+    "excerpt": "4 saate kadar işlerde: 15 dakika (İş K. m.68)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Öğle arası",
+    "*kaç dakika*",
+    "olmalı?"
+  ],
+  "cover_teaser": "Ara dinlenmesi günlük süreye göre değişir.",
+  "slides": [
+    {
+      "heading": "Süreler",
+      "body": [
+        "4 saate kadar işlerde: *15 dakika*",
+        "4-7,5 saat arası: *yarım saat*",
+        "7,5 saatten fazla: *1 saat*"
+      ]
+    },
+    {
+      "heading": "Dikkat",
+      "body": [
+        "Bu süreler asgaridir ve kural olarak aralıksız verilir.",
+        "Ara dinlenmesi *çalışma süresinden sayılmaz*."
+      ]
+    }
+  ]
+}

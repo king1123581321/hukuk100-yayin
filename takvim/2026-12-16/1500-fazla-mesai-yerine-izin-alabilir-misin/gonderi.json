@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Fazla mesai",
+    "yerine *izin*",
+    "alabilir misin?"
+  ],
+  "subtitle": "İş K. m.41: İşçi isterse fazla çalışma karşılığı ücret yerine serbest zaman kullanabilir.",
+  "caption": "Fazla mesai yerine izin alabilir misin? Serbest zaman seçeneği işçinin isteğine bağlı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Oran\n• Fazla çalışılan her saat için 1 saat 30 dakika serbest zaman.\n• Fazla sürelerle çalışmada her saat için 1 saat 15 dakika.\n\n📌 Kullanım\n• İşçi bu serbest zamanı 6 ay içinde, çalışma süreleri içinde ve ücretinden kesinti olmadan kullanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#fazlamesai",
+    "#serbestzaman",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Fazla mesai yerine izin alabilir misin?",
+    "excerpt": "Fazla çalışılan her saat için 1 saat 30 dakika serbest zaman. (İş K. m.41)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Fazla mesai",
+    "yerine *izin*",
+    "alabilir misin?"
+  ],
+  "cover_teaser": "Serbest zaman seçeneği işçinin isteğine bağlı.",
+  "slides": [
+    {
+      "heading": "Oran",
+      "body": [
+        "Fazla çalışılan her saat için *1 saat 30 dakika* serbest zaman.",
+        "Fazla sürelerle çalışmada her saat için *1 saat 15 dakika*."
+      ]
+    },
+    {
+      "heading": "Kullanım",
+      "body": [
+        "İşçi bu serbest zamanı *6 ay içinde*, çalışma süreleri içinde ve *ücretinden kesinti olmadan* kullanır."
+      ]
+    }
+  ]
+}

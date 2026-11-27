@@ -1,0 +1,48 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Birine kefil",
+    "olmadan önce",
+    "*neye dikkat* etmeli?"
+  ],
+  "subtitle": "TBK m.583: Kefalet yazılı yapılmadıkça ve azami miktar ile tarih belirtilmedikçe geçerli olmaz.",
+  "caption": "Birine kefil olmadan önce neye dikkat etmeli? Kefalet sıkı şekil şartlarına bağlı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Yazılı şekil\n• Kefalet yazılı yapılmalı, azami miktar ve kefalet tarihi belirtilmelidir.\n\n📌 El yazısı şartı\n• Azami miktarı, tarihi ve varsa müteselsil kefil olduğunu kendi el yazınla belirtmelisin.\n• Sorumluluğu artıran sonraki değişiklikler de aynı şekle bağlıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kefalet",
+    "#kefil",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Birine kefil olmadan önce neye dikkat etmeli?",
+    "excerpt": "Kefalet yazılı yapılmalı, azami miktar ve kefalet tarihi belirtilmelidir. (TBK m.583)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Birine kefil",
+    "olmadan önce",
+    "*neye dikkat* etmeli?"
+  ],
+  "cover_teaser": "Kefalet sıkı şekil şartlarına bağlı.",
+  "slides": [
+    {
+      "heading": "Yazılı şekil",
+      "body": [
+        "Kefalet *yazılı* yapılmalı, *azami miktar* ve *kefalet tarihi* belirtilmelidir."
+      ]
+    },
+    {
+      "heading": "El yazısı şartı",
+      "body": [
+        "Azami miktarı, tarihi ve varsa müteselsil kefil olduğunu *kendi el yazınla* belirtmelisin.",
+        "Sorumluluğu artıran sonraki değişiklikler de aynı şekle bağlıdır."
+      ]
+    }
+  ]
+}

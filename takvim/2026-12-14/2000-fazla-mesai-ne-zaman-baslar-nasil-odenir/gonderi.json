@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Fazla mesai*",
+    "ne zaman başlar,",
+    "nasıl ödenir?"
+  ],
+  "subtitle": "İş K. m.41: Fazla çalışma ücreti normal saat ücretinin yüzde elli yükseltilmesiyle ödenir.",
+  "caption": "Fazla mesai ne zaman başlar, nasıl ödenir? 45 saatin üzerindeki çalışma. 👉 Kaydır, 2 adımda öğren.\n\n📌 Tanım\n• Fazla çalışma, haftalık 45 saati aşan çalışmadır.\n\n📌 Ücret\n• Her fazla saat için ücret, normal saat ücretinin %50 artırılmasıyla ödenir.\n• 45 saatin altında kararlaştırılan sürelerde fazla sürelerle çalışma için %25 artırım uygulanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#fazlamesai",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Fazla mesai ne zaman başlar, nasıl ödenir?",
+    "excerpt": "Fazla çalışma, haftalık 45 saati aşan çalışmadır. (İş K. m.41)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Fazla mesai*",
+    "ne zaman başlar,",
+    "nasıl ödenir?"
+  ],
+  "cover_teaser": "45 saatin üzerindeki çalışma.",
+  "slides": [
+    {
+      "heading": "Tanım",
+      "body": [
+        "Fazla çalışma, *haftalık 45 saati aşan* çalışmadır."
+      ]
+    },
+    {
+      "heading": "Ücret",
+      "body": [
+        "Her fazla saat için ücret, normal saat ücretinin *%50 artırılmasıyla* ödenir.",
+        "45 saatin altında kararlaştırılan sürelerde *fazla sürelerle çalışma* için %25 artırım uygulanır."
+      ]
+    }
+  ]
+}

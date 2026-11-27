@@ -1,0 +1,1262 @@
+[
+  {
+    "date": "2026-11-28",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kira sözleşmesi yazılı olmak zorunda mı?",
+    "dir": "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi",
+    "images": [
+      "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/01-kapak.png",
+      "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/02-icerik.png",
+      "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/hikaye.png",
+    "x_len": 179
+  },
+  {
+    "date": "2026-11-28",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Aldığın ürün bozuk çıktı, hakların neler?",
+    "dir": "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler",
+    "images": [
+      "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/01-kapak.png",
+      "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/02-icerik.png",
+      "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/hikaye.png",
+    "x_len": 208
+  },
+  {
+    "date": "2026-11-28",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İş sözleşmesi yazılı olmak zorunda mı?",
+    "dir": "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi",
+    "images": [
+      "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/01-kapak.png",
+      "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/02-icerik.png",
+      "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/hikaye.png",
+    "x_len": 188
+  },
+  {
+    "date": "2026-11-29",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Nişan bozulunca hediyeler geri istenir mi?",
+    "dir": "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m",
+    "images": [
+      "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/01-kapak.png",
+      "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/02-icerik.png",
+      "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/hikaye.png",
+    "x_len": 188
+  },
+  {
+    "date": "2026-11-29",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Gözaltı en fazla ne kadar sürer?",
+    "dir": "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer",
+    "images": [
+      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/01-kapak.png",
+      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/02-icerik.png",
+      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/hikaye.png",
+    "x_len": 161
+  },
+  {
+    "date": "2026-11-29",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Emniyet kemeri arka koltukta da zorunlu mu?",
+    "dir": "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-",
+    "images": [
+      "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/01-kapak.png",
+      "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/02-icerik.png",
+      "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/hikaye.png",
+    "x_len": 207
+  },
+  {
+    "date": "2026-11-30",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kira her ay hangi gün ödenmeli?",
+    "dir": "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli",
+    "images": [
+      "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/01-kapak.png",
+      "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/02-icerik.png",
+      "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/hikaye.png",
+    "x_len": 172
+  },
+  {
+    "date": "2026-11-30",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ürünün kusuru 1,5 yıl sonra çıktı, geç mi?",
+    "dir": "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi",
+    "images": [
+      "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/01-kapak.png",
+      "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/02-icerik.png",
+      "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/hikaye.png",
+    "x_len": 191
+  },
+  {
+    "date": "2026-11-30",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Deneme süresi en fazla kaç ay olabilir?",
+    "dir": "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir",
+    "images": [
+      "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/01-kapak.png",
+      "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/02-icerik.png",
+      "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/hikaye.png",
+    "x_len": 192
+  },
+  {
+    "date": "2026-12-01",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Türkiye'de evlenme yaşı kaç?",
+    "dir": "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac",
+    "images": [
+      "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/01-kapak.png",
+      "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/02-icerik.png",
+      "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/hikaye.png",
+    "x_len": 147
+  },
+  {
+    "date": "2026-12-01",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "İfade verirken susma hakkın var mı?",
+    "dir": "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi",
+    "images": [
+      "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/01-kapak.png",
+      "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/02-icerik.png",
+      "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/hikaye.png",
+    "x_len": 190
+  },
+  {
+    "date": "2026-12-01",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Trafik sigortası neden zorunlu?",
+    "dir": "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu",
+    "images": [
+      "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/01-kapak.png",
+      "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/02-icerik.png",
+      "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/hikaye.png",
+    "x_len": 173
+  },
+  {
+    "date": "2026-12-02",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kirayı geciktirdin, ev sahibi hemen çıkarabilir mi?",
+    "dir": "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar",
+    "images": [
+      "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/01-kapak.png",
+      "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/02-icerik.png",
+      "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/hikaye.png",
+    "x_len": 198
+  },
+  {
+    "date": "2026-12-02",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "İkinci el üründe satıcı sorumlu mu?",
+    "dir": "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu",
+    "images": [
+      "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/01-kapak.png",
+      "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/02-icerik.png",
+      "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/hikaye.png",
+    "x_len": 178
+  },
+  {
+    "date": "2026-12-02",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İşten çıkarken kaç hafta önce haber vermelisin?",
+    "dir": "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm",
+    "images": [
+      "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/01-kapak.png",
+      "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/02-icerik.png",
+      "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/hikaye.png",
+    "x_len": 203
+  },
+  {
+    "date": "2026-12-03",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Anlaşmalı boşanma için şartlar neler?",
+    "dir": "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler",
+    "images": [
+      "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/01-kapak.png",
+      "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/02-icerik.png",
+      "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/hikaye.png",
+    "x_len": 190
+  },
+  {
+    "date": "2026-12-03",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Gözaltında hukuki yardım isteyebilir misin?",
+    "dir": "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis",
+    "images": [
+      "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/01-kapak.png",
+      "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/02-icerik.png",
+      "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/hikaye.png",
+    "x_len": 192
+  },
+  {
+    "date": "2026-12-03",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Trafik cezasına nasıl ve ne zaman itiraz edilir?",
+    "dir": "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz",
+    "images": [
+      "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/01-kapak.png",
+      "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/02-icerik.png",
+      "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/hikaye.png",
+    "x_len": 204
+  },
+  {
+    "date": "2026-12-04",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evde sonradan arıza çıktı, ne isteyebilirsin?",
+    "dir": "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir",
+    "images": [
+      "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/01-kapak.png",
+      "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/02-icerik.png",
+      "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/hikaye.png",
+    "x_len": 206
+  },
+  {
+    "date": "2026-12-04",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Yeni aldığın evde kusur çıktı, süren ne kadar?",
+    "dir": "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k",
+    "images": [
+      "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/01-kapak.png",
+      "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/02-icerik.png",
+      "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/hikaye.png",
+    "x_len": 193
+  },
+  {
+    "date": "2026-12-04",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İş güvencesi kimleri kapsıyor?",
+    "dir": "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor",
+    "images": [
+      "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/01-kapak.png",
+      "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/02-icerik.png",
+      "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/hikaye.png",
+    "x_len": 202
+  },
+  {
+    "date": "2026-12-05",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Yoksulluk nafakası kimlere verilir?",
+    "dir": "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir",
+    "images": [
+      "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/01-kapak.png",
+      "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/02-icerik.png",
+      "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/hikaye.png",
+    "x_len": 195
+  },
+  {
+    "date": "2026-12-05",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Yakalandığında ailene haber verilir mi?",
+    "dir": "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi",
+    "images": [
+      "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/01-kapak.png",
+      "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/02-icerik.png",
+      "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/hikaye.png",
+    "x_len": 177
+  },
+  {
+    "date": "2026-12-05",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Bir kamu kurumuna bilgi sorma hakkın var mı?",
+    "dir": "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var",
+    "images": [
+      "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/01-kapak.png",
+      "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/02-icerik.png",
+      "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/hikaye.png",
+    "x_len": 159
+  },
+  {
+    "date": "2026-12-06",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ev sahibi arızayı gidermezse ne olur?",
+    "dir": "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur",
+    "images": [
+      "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/01-kapak.png",
+      "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/02-icerik.png",
+      "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/hikaye.png",
+    "x_len": 179
+  },
+  {
+    "date": "2026-12-06",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Garanti süresi en az kaç yıl olmalı?",
+    "dir": "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali",
+    "images": [
+      "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/01-kapak.png",
+      "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/02-icerik.png",
+      "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/hikaye.png",
+    "x_len": 166
+  },
+  {
+    "date": "2026-12-06",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İşçi işi hemen bırakabilir mi?",
+    "dir": "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi",
+    "images": [
+      "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/01-kapak.png",
+      "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/02-icerik.png",
+      "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/hikaye.png",
+    "x_len": 187
+  },
+  {
+    "date": "2026-12-07",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Eşin aile konutunu tek başına satabilir mi?",
+    "dir": "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-",
+    "images": [
+      "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/01-kapak.png",
+      "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/02-icerik.png",
+      "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/hikaye.png",
+    "x_len": 180
+  },
+  {
+    "date": "2026-12-07",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Şikâyet için ne kadar süren var?",
+    "dir": "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var",
+    "images": [
+      "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/01-kapak.png",
+      "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/02-icerik.png",
+      "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/hikaye.png",
+    "x_len": 178
+  },
+  {
+    "date": "2026-12-07",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Bilgi edinme başvurusuna ne zaman cevap gelir?",
+    "dir": "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-",
+    "images": [
+      "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/01-kapak.png",
+      "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/02-icerik.png",
+      "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/hikaye.png",
+    "x_len": 197
+  },
+  {
+    "date": "2026-12-08",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ev sahibi evi habersiz gezdirebilir mi?",
+    "dir": "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi",
+    "images": [
+      "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/01-kapak.png",
+      "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/02-icerik.png",
+      "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-08",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Etikette başka, kasada başka fiyat çıktı?",
+    "dir": "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti",
+    "images": [
+      "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/01-kapak.png",
+      "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/02-icerik.png",
+      "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/hikaye.png",
+    "x_len": 179
+  },
+  {
+    "date": "2026-12-08",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Maaşın 20 gündür yatmadı, çalışmak zorunda mısın?",
+    "dir": "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund",
+    "images": [
+      "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/01-kapak.png",
+      "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/02-icerik.png",
+      "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/hikaye.png",
+    "x_len": 198
+  },
+  {
+    "date": "2026-12-09",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evlilikte mal rejimi nedir?",
+    "dir": "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir",
+    "images": [
+      "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/01-kapak.png",
+      "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/02-icerik.png",
+      "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/hikaye.png",
+    "x_len": 153
+  },
+  {
+    "date": "2026-12-09",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Hakarette şikâyet süresi değişti mi?",
+    "dir": "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi",
+    "images": [
+      "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/01-kapak.png",
+      "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/02-icerik.png",
+      "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/hikaye.png",
+    "x_len": 181
+  },
+  {
+    "date": "2026-12-09",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Dilekçene cevap verilmiyor, süre ne kadar?",
+    "dir": "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar",
+    "images": [
+      "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/01-kapak.png",
+      "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/02-icerik.png",
+      "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/hikaye.png",
+    "x_len": 188
+  },
+  {
+    "date": "2026-12-10",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Komşuları rahatsız eden kiracı çıkarılabilir mi?",
+    "dir": "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab",
+    "images": [
+      "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/01-kapak.png",
+      "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/02-icerik.png",
+      "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/hikaye.png",
+    "x_len": 203
+  },
+  {
+    "date": "2026-12-10",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Sözleşmedeki haksız şart seni bağlar mı?",
+    "dir": "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi",
+    "images": [
+      "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/01-kapak.png",
+      "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/02-icerik.png",
+      "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/hikaye.png",
+    "x_len": 182
+  },
+  {
+    "date": "2026-12-10",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Maaşının ne kadarı haczedilebilir?",
+    "dir": "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir",
+    "images": [
+      "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/01-kapak.png",
+      "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/02-icerik.png",
+      "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/hikaye.png",
+    "x_len": 174
+  },
+  {
+    "date": "2026-12-11",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evlilikte velayet kimde?",
+    "dir": "takvim/2026-12-11/1000-evlilikte-velayet-kimde",
+    "images": [
+      "takvim/2026-12-11/1000-evlilikte-velayet-kimde/01-kapak.png",
+      "takvim/2026-12-11/1000-evlilikte-velayet-kimde/02-icerik.png",
+      "takvim/2026-12-11/1000-evlilikte-velayet-kimde/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-11/1000-evlilikte-velayet-kimde/hikaye.png",
+    "x_len": 155
+  },
+  {
+    "date": "2026-12-11",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Uzlaştırma nedir, hangi suçlarda var?",
+    "dir": "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var",
+    "images": [
+      "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/01-kapak.png",
+      "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/02-icerik.png",
+      "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/hikaye.png",
+    "x_len": 194
+  },
+  {
+    "date": "2026-12-11",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İdareye karşı dava açma süresi ne kadar?",
+    "dir": "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar",
+    "images": [
+      "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/01-kapak.png",
+      "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/02-icerik.png",
+      "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-12",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evdeki küçük masrafları kim ödeyecek?",
+    "dir": "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek",
+    "images": [
+      "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/01-kapak.png",
+      "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/02-icerik.png",
+      "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/hikaye.png",
+    "x_len": 182
+  },
+  {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Tüketici sorununda nereye başvurmalısın?",
+    "dir": "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin",
+    "images": [
+      "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/01-kapak.png",
+      "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/02-icerik.png",
+      "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/hikaye.png",
+    "x_len": 201
+  },
+  {
+    "date": "2026-12-12",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Bordro almak senin hakkın mı?",
+    "dir": "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi",
+    "images": [
+      "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/01-kapak.png",
+      "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/02-icerik.png",
+      "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/hikaye.png",
+    "x_len": 161
+  },
+  {
+    "date": "2026-12-13",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Velayet sende değil, çocuğunu görebilir misin?",
+    "dir": "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m",
+    "images": [
+      "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/01-kapak.png",
+      "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/02-icerik.png",
+      "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/hikaye.png",
+    "x_len": 202
+  },
+  {
+    "date": "2026-12-13",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Meşru müdafaa ne zaman kabul edilir?",
+    "dir": "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir",
+    "images": [
+      "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/01-kapak.png",
+      "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/02-icerik.png",
+      "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/hikaye.png",
+    "x_len": 197
+  },
+  {
+    "date": "2026-12-13",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ödeme emri geldi, itiraz için kaç günün var?",
+    "dir": "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v",
+    "images": [
+      "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/01-kapak.png",
+      "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/02-icerik.png",
+      "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/hikaye.png",
+    "x_len": 186
+  },
+  {
+    "date": "2026-12-14",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Sözleşme bitmeden çıkarsan kira biter mi?",
+    "dir": "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi",
+    "images": [
+      "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/01-kapak.png",
+      "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/02-icerik.png",
+      "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/hikaye.png",
+    "x_len": 172
+  },
+  {
+    "date": "2026-12-14",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Konut kredisini erken kapatırsan ne olur?",
+    "dir": "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur",
+    "images": [
+      "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/01-kapak.png",
+      "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/02-icerik.png",
+      "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/hikaye.png",
+    "x_len": 185
+  },
+  {
+    "date": "2026-12-14",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Fazla mesai ne zaman başlar, nasıl ödenir?",
+    "dir": "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir",
+    "images": [
+      "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/01-kapak.png",
+      "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/02-icerik.png",
+      "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/hikaye.png",
+    "x_len": 188
+  },
+  {
+    "date": "2026-12-15",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Anne baba evli değilse velayet kimde olur?",
+    "dir": "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu",
+    "images": [
+      "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/01-kapak.png",
+      "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/02-icerik.png",
+      "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/hikaye.png",
+    "x_len": 152
+  },
+  {
+    "date": "2026-12-15",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Zorunluluk hâli neyi ifade eder?",
+    "dir": "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder",
+    "images": [
+      "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/01-kapak.png",
+      "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/02-icerik.png",
+      "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/hikaye.png",
+    "x_len": 192
+  },
+  {
+    "date": "2026-12-15",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kira süresi bitti, sözleşme kendiliğinden uzar mı?",
+    "dir": "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden",
+    "images": [
+      "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/01-kapak.png",
+      "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/02-icerik.png",
+      "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/hikaye.png",
+    "x_len": 199
+  },
+  {
+    "date": "2026-12-16",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "İzin vermediğin reklam SMS'leri gönderilebilir mi?",
+    "dir": "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil",
+    "images": [
+      "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/01-kapak.png",
+      "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/02-icerik.png",
+      "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/hikaye.png",
+    "x_len": 202
+  },
+  {
+    "date": "2026-12-16",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Fazla mesai yerine izin alabilir misin?",
+    "dir": "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin",
+    "images": [
+      "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/01-kapak.png",
+      "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/02-icerik.png",
+      "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-16",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Mirasta ilk sırada kimler var?",
+    "dir": "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var",
+    "images": [
+      "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/01-kapak.png",
+      "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/02-icerik.png",
+      "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/hikaye.png",
+    "x_len": 171
+  },
+  {
+    "date": "2026-12-17",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Mesajla hakaret de suç sayılır mı?",
+    "dir": "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi",
+    "images": [
+      "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/01-kapak.png",
+      "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/02-icerik.png",
+      "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/hikaye.png",
+    "x_len": 185
+  },
+  {
+    "date": "2026-12-17",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "10 yıllık kiracı sebepsiz çıkarılabilir mi?",
+    "dir": "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-",
+    "images": [
+      "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/01-kapak.png",
+      "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/02-icerik.png",
+      "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/hikaye.png",
+    "x_len": 195
+  },
+  {
+    "date": "2026-12-17",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Reklam mesajlarını durdurmak mümkün mü?",
+    "dir": "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu",
+    "images": [
+      "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/01-kapak.png",
+      "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/02-icerik.png",
+      "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/hikaye.png",
+    "x_len": 198
+  },
+  {
+    "date": "2026-12-18",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Haftada en fazla kaç saat çalıştırılabilirsin?",
+    "dir": "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil",
+    "images": [
+      "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/01-kapak.png",
+      "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/02-icerik.png",
+      "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/hikaye.png",
+    "x_len": 178
+  },
+  {
+    "date": "2026-12-18",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Sağ kalan eşin miras payı ne kadar?",
+    "dir": "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar",
+    "images": [
+      "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/01-kapak.png",
+      "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/02-icerik.png",
+      "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-18",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Tehdit ne zaman suç olur?",
+    "dir": "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur",
+    "images": [
+      "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/01-kapak.png",
+      "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/02-icerik.png",
+      "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/hikaye.png",
+    "x_len": 162
+  },
+  {
+    "date": "2026-12-19",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evden çıkacağını WhatsApp'tan bildirmek yeter mi?",
+    "dir": "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-",
+    "images": [
+      "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/01-kapak.png",
+      "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/02-icerik.png",
+      "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/hikaye.png",
+    "x_len": 195
+  },
+  {
+    "date": "2026-12-19",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Hafta tatili işçinin hakkı mı?",
+    "dir": "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi",
+    "images": [
+      "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/01-kapak.png",
+      "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/02-icerik.png",
+      "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/hikaye.png",
+    "x_len": 189
+  },
+  {
+    "date": "2026-12-19",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Seni mirastan tamamen çıkarabilirler mi?",
+    "dir": "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi",
+    "images": [
+      "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/01-kapak.png",
+      "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/02-icerik.png",
+      "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/hikaye.png",
+    "x_len": 155
+  },
+  {
+    "date": "2026-12-20",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evine izinsiz giren ne ceza alır?",
+    "dir": "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir",
+    "images": [
+      "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/01-kapak.png",
+      "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/02-icerik.png",
+      "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/hikaye.png",
+    "x_len": 196
+  },
+  {
+    "date": "2026-12-20",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ev sahibi ihtiyacı var diye seni çıkarabilir mi?",
+    "dir": "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab",
+    "images": [
+      "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/01-kapak.png",
+      "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/02-icerik.png",
+      "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/hikaye.png",
+    "x_len": 205
+  },
+  {
+    "date": "2026-12-20",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Bayramda çalışırsan ne kazanırsın?",
+    "dir": "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin",
+    "images": [
+      "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/01-kapak.png",
+      "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/02-icerik.png",
+      "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/hikaye.png",
+    "x_len": 181
+  },
+  {
+    "date": "2026-12-21",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "El yazısıyla vasiyet geçerli mi?",
+    "dir": "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi",
+    "images": [
+      "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/01-kapak.png",
+      "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/02-icerik.png",
+      "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/hikaye.png",
+    "x_len": 195
+  },
+  {
+    "date": "2026-12-21",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Konuşmaları gizlice kaydetmek suç mu?",
+    "dir": "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu",
+    "images": [
+      "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/01-kapak.png",
+      "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/02-icerik.png",
+      "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/hikaye.png",
+    "x_len": 172
+  },
+  {
+    "date": "2026-12-21",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ev satıldı, yeni sahibi seni çıkarabilir mi?",
+    "dir": "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-",
+    "images": [
+      "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/01-kapak.png",
+      "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/02-icerik.png",
+      "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-22",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Öğle arası kaç dakika olmalı?",
+    "dir": "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali",
+    "images": [
+      "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/01-kapak.png",
+      "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/02-icerik.png",
+      "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/hikaye.png",
+    "x_len": 194
+  },
+  {
+    "date": "2026-12-22",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Borçlu birinden miras kaldı, reddedebilir misin?",
+    "dir": "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir",
+    "images": [
+      "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/01-kapak.png",
+      "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/02-icerik.png",
+      "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/hikaye.png",
+    "x_len": 155
+  },
+  {
+    "date": "2026-12-22",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kişisel verileri izinsiz kaydetmek suç mu?",
+    "dir": "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m",
+    "images": [
+      "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/01-kapak.png",
+      "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/02-icerik.png",
+      "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/hikaye.png",
+    "x_len": 186
+  },
+  {
+    "date": "2026-12-23",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "İmzaladığın tahliye taahhüdü ne anlama gelir?",
+    "dir": "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g",
+    "images": [
+      "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/01-kapak.png",
+      "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/02-icerik.png",
+      "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/hikaye.png",
+    "x_len": 203
+  },
+  {
+    "date": "2026-12-23",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Gece vardiyası en fazla kaç saat sürebilir?",
+    "dir": "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil",
+    "images": [
+      "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/01-kapak.png",
+      "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/02-icerik.png",
+      "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/hikaye.png",
+    "x_len": 165
+  },
+  {
+    "date": "2026-12-23",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "İki haklı ihtar kiracı için ne demek?",
+    "dir": "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek",
+    "images": [
+      "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/01-kapak.png",
+      "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/02-icerik.png",
+      "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/hikaye.png",
+    "x_len": 193
+  },
+  {
+    "date": "2026-12-24",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kiracı aidattan sorumlu mu?",
+    "dir": "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu",
+    "images": [
+      "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/01-kapak.png",
+      "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/02-icerik.png",
+      "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/hikaye.png",
+    "x_len": 175
+  },
+  {
+    "date": "2026-12-24",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Doğum izni toplam kaç hafta?",
+    "dir": "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta",
+    "images": [
+      "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/01-kapak.png",
+      "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/02-icerik.png",
+      "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/hikaye.png",
+    "x_len": 202
+  },
+  {
+    "date": "2026-12-24",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ödenmemiş kira kaç yıl sonra istenemez?",
+    "dir": "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez",
+    "images": [
+      "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/01-kapak.png",
+      "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/02-icerik.png",
+      "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/hikaye.png",
+    "x_len": 184
+  },
+  {
+    "date": "2026-12-25",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Bir alacak sonsuza kadar istenebilir mi?",
+    "dir": "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi",
+    "images": [
+      "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/01-kapak.png",
+      "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/02-icerik.png",
+      "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/hikaye.png",
+    "x_len": 176
+  },
+  {
+    "date": "2026-12-25",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Doğumdan sonra yarım gün çalışabilir misin?",
+    "dir": "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis",
+    "images": [
+      "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/01-kapak.png",
+      "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/02-icerik.png",
+      "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/hikaye.png",
+    "x_len": 211
+  },
+  {
+    "date": "2026-12-25",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Uğradığın zarar için ne kadar süren var?",
+    "dir": "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var",
+    "images": [
+      "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/01-kapak.png",
+      "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/02-icerik.png",
+      "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/hikaye.png",
+    "x_len": 200
+  },
+  {
+    "date": "2026-12-26",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Birine kefil olmadan önce neye dikkat etmeli?",
+    "dir": "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et",
+    "images": [
+      "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/01-kapak.png",
+      "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/02-icerik.png",
+      "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/hikaye.png",
+    "x_len": 193
+  },
+  {
+    "date": "2026-12-26",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "İşvereni dava etmeden önce nereye gitmelisin?",
+    "dir": "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel",
+    "images": [
+      "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/01-kapak.png",
+      "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/02-icerik.png",
+      "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/hikaye.png",
+    "x_len": 209
+  },
+  {
+    "date": "2026-12-26",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Evli biri eşine sormadan kefil olabilir mi?",
+    "dir": "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-",
+    "images": [
+      "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/01-kapak.png",
+      "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/02-icerik.png",
+      "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/hikaye.png",
+    "x_len": 177
+  },
+  {
+    "date": "2026-12-27",
+    "time": "10:00",
+    "tz": "Europe/Istanbul",
+    "title": "Kiraladığın eve tadilat yapabilir misin?",
+    "dir": "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin",
+    "images": [
+      "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/01-kapak.png",
+      "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/02-icerik.png",
+      "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/hikaye.png",
+    "x_len": 188
+  },
+  {
+    "date": "2026-12-27",
+    "time": "15:00",
+    "tz": "Europe/Istanbul",
+    "title": "Ev sahibi oturduğun evde tadilat yapabilir mi?",
+    "dir": "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil",
+    "images": [
+      "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/01-kapak.png",
+      "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/02-icerik.png",
+      "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/hikaye.png",
+    "x_len": 196
+  },
+  {
+    "date": "2026-12-27",
+    "time": "20:00",
+    "tz": "Europe/Istanbul",
+    "title": "Aldığın üründe kusur çıktı, ne zaman bildirmeli?",
+    "dir": "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild",
+    "images": [
+      "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/01-kapak.png",
+      "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/02-icerik.png",
+      "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/03-icerik.png"
+    ],
+    "story": "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/hikaye.png",
+    "x_len": 178
+  }
+]

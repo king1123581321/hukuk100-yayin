@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Muhakemesi",
+  "title_lines": [
+    "Yakalandığında",
+    "*ailene haber*",
+    "verilir mi?"
+  ],
+  "subtitle": "CMK m.147: Yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.",
+  "caption": "Yakalandığında ailene haber verilir mi? Yakınlara bildirim hakkı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.\n\n📌 Diğer haklar\n• Yüklenen suç anlatılır.\n• Müdafi seçme ve susma hakları bildirilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#yakalama",
+    "#cezamuhakemesi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Yakalandığında ailene haber verilir mi?",
+    "excerpt": "Yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir. (CMK m.147)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Yakalandığında",
+    "*ailene haber*",
+    "verilir mi?"
+  ],
+  "cover_teaser": "Yakınlara bildirim hakkı.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Yakalanan kişinin *yakınlarından istediğine* yakalandığı *derhâl bildirilir*."
+      ]
+    },
+    {
+      "heading": "Diğer haklar",
+      "body": [
+        "Yüklenen suç anlatılır.",
+        "Müdafi seçme ve susma hakları bildirilir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "Konuşmaları",
+    "*gizlice kaydetmek*",
+    "suç mu?"
+  ],
+  "subtitle": "TCK m.133: Kişiler arasındaki aleni olmayan konuşmaları rızasız kaydetmek suçtur.",
+  "caption": "Konuşmaları gizlice kaydetmek suç mu? Haberleşmenin gizliliğinin korunması. 👉 Kaydır, 2 adımda öğren.\n\n📌 Başkalarının konuşması\n• Aleni olmayan konuşmaları taraflardan birinin rızası olmadan dinlemek veya kaydetmek suçtur.\n\n📌 Katıldığın konuşma\n• Katıldığın aleni olmayan söyleşiyi diğerlerinin rızası olmadan kaydetmek de suçtur.\n• Bu kayıtları hukuka aykırı ifşa etmek ayrıca cezalandırılır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#seskaydı",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Konuşmaları gizlice kaydetmek suç mu?",
+    "excerpt": "Aleni olmayan konuşmaları taraflardan birinin rızası olmadan dinlemek veya kaydetmek suçtur. (TCK m.133)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Konuşmaları",
+    "*gizlice kaydetmek*",
+    "suç mu?"
+  ],
+  "cover_teaser": "Haberleşmenin gizliliğinin korunması.",
+  "slides": [
+    {
+      "heading": "Başkalarının konuşması",
+      "body": [
+        "Aleni olmayan konuşmaları *taraflardan birinin rızası olmadan* dinlemek veya kaydetmek suçtur."
+      ]
+    },
+    {
+      "heading": "Katıldığın konuşma",
+      "body": [
+        "Katıldığın aleni olmayan söyleşiyi *diğerlerinin rızası olmadan* kaydetmek de suçtur.",
+        "Bu kayıtları hukuka aykırı *ifşa etmek* ayrıca cezalandırılır."
+      ]
+    }
+  ]
+}

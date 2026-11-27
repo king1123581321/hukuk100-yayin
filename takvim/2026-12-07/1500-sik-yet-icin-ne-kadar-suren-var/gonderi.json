@@ -1,0 +1,47 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "Şikâyet için",
+    "*ne kadar süren*",
+    "var?"
+  ],
+  "subtitle": "TCK m.73: Şikâyete bağlı suçlarda altı ay içinde şikâyette bulunulmazsa soruşturma yapılamaz.",
+  "caption": "Şikâyet için ne kadar süren var? Şikâyete bağlı suçlarda süre kısa. 👉 Kaydır, 2 adımda öğren.\n\n📌 6 ay\n• Şikâyete bağlı suçta yetkili kişi 6 ay içinde şikâyet etmezse soruşturma yapılamaz.\n\n📌 Başlangıç\n• Süre, fiili ve faili öğrendiğin günden başlar ve dava zamanaşımını geçemez.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#şikayet",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Şikâyet için ne kadar süren var?",
+    "excerpt": "Şikâyete bağlı suçta yetkili kişi 6 ay içinde şikâyet etmezse soruşturma yapılamaz. (TCK m.73)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Şikâyet için",
+    "*ne kadar süren*",
+    "var?"
+  ],
+  "cover_teaser": "Şikâyete bağlı suçlarda süre kısa.",
+  "slides": [
+    {
+      "heading": "6 ay",
+      "body": [
+        "Şikâyete bağlı suçta yetkili kişi *6 ay içinde* şikâyet etmezse soruşturma yapılamaz."
+      ]
+    },
+    {
+      "heading": "Başlangıç",
+      "body": [
+        "Süre, *fiili ve faili öğrendiğin* günden başlar ve dava zamanaşımını geçemez."
+      ]
+    }
+  ]
+}

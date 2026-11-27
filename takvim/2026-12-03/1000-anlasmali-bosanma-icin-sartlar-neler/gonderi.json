@@ -1,0 +1,49 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "*Anlaşmalı boşanma*",
+    "için şartlar",
+    "neler?"
+  ],
+  "subtitle": "TMK m.166: Evlilik en az bir yıl sürmüşse eşlerin birlikte başvurusuyla anlaşmalı boşanma mümkündür.",
+  "caption": "Anlaşmalı boşanma için şartlar neler? Kanunda aranan koşullar. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• Evlilik en az 1 yıl sürmüş olmalı.\n• Eşler birlikte başvurmalı ya da biri diğerinin davasını kabul etmeli.\n\n📌 Hâkimin rolü\n• Hâkim tarafları bizzat dinler, iradelerin serbest açıklandığına kanaat getirir.\n• Mali sonuçlar ve çocuklarla ilgili düzenlemeyi uygun bulmalıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#boşanma",
+    "#ailehukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Anlaşmalı boşanma için şartlar neler?",
+    "excerpt": "Evlilik en az 1 yıl sürmüş olmalı. (TMK m.166)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Anlaşmalı boşanma*",
+    "için şartlar",
+    "neler?"
+  ],
+  "cover_teaser": "Kanunda aranan koşullar.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "Evlilik *en az 1 yıl* sürmüş olmalı.",
+        "Eşler *birlikte başvurmalı* ya da biri diğerinin davasını kabul etmeli."
+      ]
+    },
+    {
+      "heading": "Hâkimin rolü",
+      "body": [
+        "Hâkim tarafları *bizzat dinler*, iradelerin serbest açıklandığına kanaat getirir.",
+        "Mali sonuçlar ve çocuklarla ilgili düzenlemeyi *uygun bulmalıdır*."
+      ]
+    }
+  ]
+}

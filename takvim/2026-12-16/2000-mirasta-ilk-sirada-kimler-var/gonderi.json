@@ -1,0 +1,48 @@
+{
+  "kicker": "Miras Hukuku",
+  "title_lines": [
+    "Mirasta",
+    "*ilk sırada*",
+    "kimler var?"
+  ],
+  "subtitle": "TMK m.495: Mirasbırakanın birinci derece mirasçıları altsoyudur; çocuklar eşit mirasçıdır.",
+  "caption": "Mirasta ilk sırada kimler var? Yasal mirasçıların ilk zümresi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Birinci derece\n• Mirasbırakanın altsoyu, yani çocukları.\n• Çocuklar eşit olarak mirasçıdır.\n\n📌 Halefiyet\n• Önce ölen çocuğun yerini kendi altsoyu (torunlar) alır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#miras",
+    "#mirashukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Mirasta ilk sırada kimler var?",
+    "excerpt": "Mirasbırakanın altsoyu, yani çocukları. (TMK m.495)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Mirasta",
+    "*ilk sırada*",
+    "kimler var?"
+  ],
+  "cover_teaser": "Yasal mirasçıların ilk zümresi.",
+  "slides": [
+    {
+      "heading": "Birinci derece",
+      "body": [
+        "Mirasbırakanın *altsoyu*, yani çocukları.",
+        "Çocuklar *eşit* olarak mirasçıdır."
+      ]
+    },
+    {
+      "heading": "Halefiyet",
+      "body": [
+        "Önce ölen çocuğun yerini *kendi altsoyu* (torunlar) alır."
+      ]
+    }
+  ]
+}

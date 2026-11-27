@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Ev sahibi evi",
+    "*habersiz* gezdirebilir",
+    "mi?"
+  ],
+  "subtitle": "TBK m.319: Kiraya veren, gezilip görülmeyi uygun bir süre önce kiracıya bildirmek zorundadır.",
+  "caption": "Ev sahibi evi habersiz gezdirebilir mi? Gezdirme hakkının sınırları var. 👉 Kaydır, 2 adımda öğren.\n\n📌 Ne zaman?\n• Bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde.\n\n📌 Nasıl?\n• Kiraya veren gezmeyi uygun bir süre önce bildirmek zorundadır.\n• Gezme sırasında kiracının yararı gözetilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiracı",
+    "#evsahibi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ev sahibi evi habersiz gezdirebilir mi?",
+    "excerpt": "Bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde. (TBK m.319)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Ev sahibi evi",
+    "*habersiz* gezdirebilir",
+    "mi?"
+  ],
+  "cover_teaser": "Gezdirme hakkının sınırları var.",
+  "slides": [
+    {
+      "heading": "Ne zaman?",
+      "body": [
+        "Bakım, satış ya da sonraki kiralama için *zorunlu olduğu ölçüde*."
+      ]
+    },
+    {
+      "heading": "Nasıl?",
+      "body": [
+        "Kiraya veren gezmeyi *uygun bir süre önce bildirmek* zorundadır.",
+        "Gezme sırasında *kiracının yararı* gözetilir."
+      ]
+    }
+  ]
+}

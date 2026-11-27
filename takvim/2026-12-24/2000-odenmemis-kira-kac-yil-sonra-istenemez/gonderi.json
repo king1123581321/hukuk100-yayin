@@ -1,0 +1,48 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Ödenmemiş kira",
+    "*kaç yıl sonra*",
+    "istenemez?"
+  ],
+  "subtitle": "TBK m.147: Kira bedelleri ve ücret gibi dönemsel edimler beş yıllık zamanaşımına tabidir.",
+  "caption": "Ödenmemiş kira kaç yıl sonra istenemez? Dönemsel alacaklarda zamanaşımı kısa. 👉 Kaydır, 2 adımda öğren.\n\n📌 5 yıl\n• Kira bedelleri, faizler ve ücret gibi dönemsel edimler 5 yıllık zamanaşımına tabidir.\n\n📌 Diğer örnekler\n• Otel, lokanta gibi yerlerdeki konaklama ve yeme içme bedelleri.\n• Küçük çaplı perakende satışlardan doğan alacaklar.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#zamanaşımı",
+    "#kira",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ödenmemiş kira kaç yıl sonra istenemez?",
+    "excerpt": "Kira bedelleri, faizler ve ücret gibi dönemsel edimler 5 yıllık zamanaşımına tabidir. (TBK m.147)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Ödenmemiş kira",
+    "*kaç yıl sonra*",
+    "istenemez?"
+  ],
+  "cover_teaser": "Dönemsel alacaklarda zamanaşımı kısa.",
+  "slides": [
+    {
+      "heading": "5 yıl",
+      "body": [
+        "Kira bedelleri, faizler ve ücret gibi *dönemsel edimler* 5 yıllık zamanaşımına tabidir."
+      ]
+    },
+    {
+      "heading": "Diğer örnekler",
+      "body": [
+        "Otel, lokanta gibi yerlerdeki konaklama ve yeme içme bedelleri.",
+        "Küçük çaplı perakende satışlardan doğan alacaklar."
+      ]
+    }
+  ]
+}

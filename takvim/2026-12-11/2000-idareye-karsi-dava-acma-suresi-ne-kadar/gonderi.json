@@ -1,0 +1,48 @@
+{
+  "kicker": "İdare Hukuku",
+  "title_lines": [
+    "İdareye karşı",
+    "*dava açma süresi*",
+    "ne kadar?"
+  ],
+  "subtitle": "İYUK m.7: Dava açma süresi idare mahkemelerinde altmış, vergi mahkemelerinde otuz gündür.",
+  "caption": "İdareye karşı dava açma süresi ne kadar? İdari yargıda süreler kısa. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süreler\n• Özel kanunda ayrı süre yoksa Danıştay ve idare mahkemelerinde 60 gün.\n• Vergi mahkemelerinde 30 gün.\n\n📌 Başlangıç\n• İdari uyuşmazlıklarda yazılı bildirimin yapıldığı tarihi izleyen günden başlar.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#idaridava",
+    "#idarehukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İdareye karşı dava açma süresi ne kadar?",
+    "excerpt": "Özel kanunda ayrı süre yoksa Danıştay ve idare mahkemelerinde 60 gün. (İYUK m.7)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İdareye karşı",
+    "*dava açma süresi*",
+    "ne kadar?"
+  ],
+  "cover_teaser": "İdari yargıda süreler kısa.",
+  "slides": [
+    {
+      "heading": "Süreler",
+      "body": [
+        "Özel kanunda ayrı süre yoksa Danıştay ve idare mahkemelerinde *60 gün*.",
+        "Vergi mahkemelerinde *30 gün*."
+      ]
+    },
+    {
+      "heading": "Başlangıç",
+      "body": [
+        "İdari uyuşmazlıklarda *yazılı bildirimin yapıldığı* tarihi izleyen günden başlar."
+      ]
+    }
+  ]
+}

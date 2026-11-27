@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "*Zorunluluk hâli*",
+    "neyi",
+    "ifade eder?"
+  ],
+  "subtitle": "TCK m.25: Başka suretle korunma olanağı bulunmayan ağır ve muhakkak tehlikeden kurtulma zorunluluğu.",
+  "caption": "Zorunluluk hâli neyi ifade eder? Ağır tehlikeden kurtulma durumu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• Bir hakka yönelik, bilerek neden olmadığın ağır ve muhakkak bir tehlike.\n• Başka suretle korunma olanağının bulunmaması.\n\n📌 Orantılılık\n• Tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmalıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#zorunlulukhali",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Zorunluluk hâli neyi ifade eder?",
+    "excerpt": "Bir hakka yönelik, bilerek neden olmadığın ağır ve muhakkak bir tehlike. (TCK m.25)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Zorunluluk hâli*",
+    "neyi",
+    "ifade eder?"
+  ],
+  "cover_teaser": "Ağır tehlikeden kurtulma durumu.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "Bir hakka yönelik, *bilerek neden olmadığın* ağır ve muhakkak bir tehlike.",
+        "*Başka suretle korunma olanağının* bulunmaması."
+      ]
+    },
+    {
+      "heading": "Orantılılık",
+      "body": [
+        "Tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında *orantı* bulunmalıdır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "kicker": "Trafik Hukuku",
+  "title_lines": [
+    "*Trafik sigortası*",
+    "neden",
+    "zorunlu?"
+  ],
+  "subtitle": "KTK m.91: İşletenlerin zorunlu mali sorumluluk sigortası yaptırmaları zorunludur.",
+  "caption": "Trafik sigortası neden zorunlu? Zorunlu mali sorumluluk sigortası. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Araç işletenleri, üçüncü kişilere verilecek zararlara karşı mali sorumluluk sigortası yaptırmak zorundadır.\n\n📌 Sonuç\n• Geçerli zorunlu sigortası bulunmayan araçlar trafikten men edilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#trafiksigortası",
+    "#trafik",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Trafik sigortası neden zorunlu?",
+    "excerpt": "Araç işletenleri, üçüncü kişilere verilecek zararlara karşı mali sorumluluk sigortası yaptırmak zorundadır. (KTK m.91)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Trafik sigortası*",
+    "neden",
+    "zorunlu?"
+  ],
+  "cover_teaser": "Zorunlu mali sorumluluk sigortası.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Araç işletenleri, üçüncü kişilere verilecek zararlara karşı *mali sorumluluk sigortası* yaptırmak zorundadır."
+      ]
+    },
+    {
+      "heading": "Sonuç",
+      "body": [
+        "Geçerli zorunlu sigortası bulunmayan araçlar *trafikten men edilir*."
+      ]
+    }
+  ]
+}

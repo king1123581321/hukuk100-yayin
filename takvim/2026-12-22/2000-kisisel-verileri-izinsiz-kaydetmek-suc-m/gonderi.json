@@ -1,0 +1,47 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "Kişisel verileri",
+    "*izinsiz kaydetmek*",
+    "suç mu?"
+  ],
+  "subtitle": "TCK m.135: Hukuka aykırı olarak kişisel verileri kaydeden kimseye hapis cezası verilir.",
+  "caption": "Kişisel verileri izinsiz kaydetmek suç mu? TCK'da kişisel verilerin korunması. 👉 Kaydır, 2 adımda öğren.\n\n📌 Suç\n• Hukuka aykırı olarak kişisel verileri kaydeden kimseye hapis cezası verilir.\n\n📌 Ağırlaştırıcı hâl\n• Veri siyasi, dini görüş, sağlık durumu veya cinsel yaşam gibi hassas bir alana ilişkinse ceza yarı oranında artırılır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kişiselveri",
+    "#kvkk",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kişisel verileri izinsiz kaydetmek suç mu?",
+    "excerpt": "Hukuka aykırı olarak kişisel verileri kaydeden kimseye hapis cezası verilir. (TCK m.135)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kişisel verileri",
+    "*izinsiz kaydetmek*",
+    "suç mu?"
+  ],
+  "cover_teaser": "TCK'da kişisel verilerin korunması.",
+  "slides": [
+    {
+      "heading": "Suç",
+      "body": [
+        "Hukuka aykırı olarak kişisel verileri *kaydeden* kimseye hapis cezası verilir."
+      ]
+    },
+    {
+      "heading": "Ağırlaştırıcı hâl",
+      "body": [
+        "Veri siyasi, dini görüş, sağlık durumu veya cinsel yaşam gibi *hassas bir alana* ilişkinse ceza *yarı oranında artırılır*."
+      ]
+    }
+  ]
+}

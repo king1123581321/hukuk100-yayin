@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "*Mesajla hakaret*",
+    "de suç",
+    "sayılır mı?"
+  ],
+  "subtitle": "TCK m.125: Hakaret, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle de işlenebilir.",
+  "caption": "Mesajla hakaret de suç sayılır mı? Hakaretin yazılı ve sesli iletiyle işlenmesi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Suç\n• Onur, şeref ve saygınlığa saldırı niteliğinde somut fiil isnadı veya sövme.\n\n📌 Mesajla\n• Mağduru muhatap alan sesli, yazılı veya görüntülü iletiyle işlenmesi de aynı cezayı gerektirir.\n• Alenen işlenirse ceza artırılır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#hakaret",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Mesajla hakaret de suç sayılır mı?",
+    "excerpt": "Onur, şeref ve saygınlığa saldırı niteliğinde somut fiil isnadı veya sövme. (TCK m.125)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Mesajla hakaret*",
+    "de suç",
+    "sayılır mı?"
+  ],
+  "cover_teaser": "Hakaretin yazılı ve sesli iletiyle işlenmesi.",
+  "slides": [
+    {
+      "heading": "Suç",
+      "body": [
+        "Onur, şeref ve saygınlığa saldırı niteliğinde *somut fiil isnadı veya sövme*."
+      ]
+    },
+    {
+      "heading": "Mesajla",
+      "body": [
+        "Mağduru muhatap alan *sesli, yazılı veya görüntülü iletiyle* işlenmesi de aynı cezayı gerektirir.",
+        "*Alenen* işlenirse ceza artırılır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Sözleşme bitmeden",
+    "çıkarsan kira",
+    "*biter mi*?"
+  ],
+  "subtitle": "TBK m.325: Erken boşaltmada kira borcu, makul bir süre için devam eder.",
+  "caption": "Sözleşme bitmeden çıkarsan kira biter mi? Erken çıkışın sonucu kanunda belli. 👉 Kaydır, 2 adımda öğren.\n\n📌 Borç devam eder\n• Kira borcu, evin benzer koşullarla kiraya verilebileceği makul süre kadar sürer.\n\n📌 Yeni kiracı bulursan\n• Ödeme gücü olan ve devralmaya hazır yeni kiracı bulursan borcun sona erer.\n• Kiraya veren elde ettiği yararları kiradan indirmek zorundadır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kirasözleşmesi",
+    "#kiracıhakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Sözleşme bitmeden çıkarsan kira biter mi?",
+    "excerpt": "Kira borcu, evin benzer koşullarla kiraya verilebileceği makul süre kadar sürer. (TBK m.325)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Sözleşme bitmeden",
+    "çıkarsan kira",
+    "*biter mi*?"
+  ],
+  "cover_teaser": "Erken çıkışın sonucu kanunda belli.",
+  "slides": [
+    {
+      "heading": "Borç devam eder",
+      "body": [
+        "Kira borcu, evin benzer koşullarla *kiraya verilebileceği makul süre* kadar sürer."
+      ]
+    },
+    {
+      "heading": "Yeni kiracı bulursan",
+      "body": [
+        "Ödeme gücü olan ve devralmaya hazır *yeni kiracı* bulursan borcun sona erer.",
+        "Kiraya veren elde ettiği yararları kiradan *indirmek zorundadır*."
+      ]
+    }
+  ]
+}

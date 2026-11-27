@@ -1,0 +1,47 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "İmzaladığın",
+    "*tahliye taahhüdü*",
+    "ne anlama gelir?"
+  ],
+  "subtitle": "TBK m.352: Yazılı tahliye taahhüdünde kiraya veren bir ay içinde icra veya dava yoluna gidebilir.",
+  "caption": "İmzaladığın tahliye taahhüdü ne anlama gelir? Bir imza ile belirli bir tarihte boşaltma sözü. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Kiracı, teslimden sonra belli bir tarihte boşaltmayı yazılı üstlenmişse...\n\n📌 Sonuç\n• Kiraya veren bu tarihten itibaren bir ay içinde icraya başvurarak veya dava açarak sözleşmeyi sona erdirebilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tahliyetaahhüdü",
+    "#kiracı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İmzaladığın tahliye taahhüdü ne anlama gelir?",
+    "excerpt": "Kiracı, teslimden sonra belli bir tarihte boşaltmayı yazılı üstlenmişse... (TBK m.352)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İmzaladığın",
+    "*tahliye taahhüdü*",
+    "ne anlama gelir?"
+  ],
+  "cover_teaser": "Bir imza ile belirli bir tarihte boşaltma sözü.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Kiracı, teslimden *sonra* belli bir tarihte boşaltmayı *yazılı* üstlenmişse..."
+      ]
+    },
+    {
+      "heading": "Sonuç",
+      "body": [
+        "Kiraya veren bu tarihten itibaren *bir ay içinde* icraya başvurarak veya dava açarak sözleşmeyi sona erdirebilir."
+      ]
+    }
+  ]
+}

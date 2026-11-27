@@ -1,0 +1,47 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Hafta tatili*",
+    "işçinin",
+    "hakkı mı?"
+  ],
+  "subtitle": "İş K. m.46: İşçilere yedi günlük zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme verilir.",
+  "caption": "Hafta tatili işçinin hakkı mı? Kesintisiz dinlenme süresi kanunda yazılı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• İşçiye 7 günlük zaman dilimi içinde kesintisiz en az 24 saat dinlenme verilir.\n\n📌 Şart\n• Tatil gününden önce kanuna göre belirlenen iş günlerinde çalışmış olmak.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#haftatatili",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Hafta tatili işçinin hakkı mı?",
+    "excerpt": "İşçiye 7 günlük zaman dilimi içinde kesintisiz en az 24 saat dinlenme verilir. (İş K. m.46)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Hafta tatili*",
+    "işçinin",
+    "hakkı mı?"
+  ],
+  "cover_teaser": "Kesintisiz dinlenme süresi kanunda yazılı.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "İşçiye *7 günlük* zaman dilimi içinde *kesintisiz en az 24 saat* dinlenme verilir."
+      ]
+    },
+    {
+      "heading": "Şart",
+      "body": [
+        "Tatil gününden önce kanuna göre belirlenen iş günlerinde *çalışmış olmak*."
+      ]
+    }
+  ]
+}

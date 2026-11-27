@@ -1,0 +1,47 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Bayramda*",
+    "çalışırsan",
+    "ne kazanırsın?"
+  ],
+  "subtitle": "İş K. m.47: Bayram ve genel tatilde çalışan işçiye ayrıca her gün için bir günlük ücret ödenir.",
+  "caption": "Bayramda çalışırsan ne kazanırsın? Ulusal bayram ve genel tatil ücreti. 👉 Kaydır, 2 adımda öğren.\n\n📌 Çalışmazsan\n• O günün ücreti bir iş karşılığı olmaksızın tam ödenir.\n\n📌 Çalışırsan\n• Ayrıca çalışılan her gün için bir günlük ücret daha ödenir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#bayram",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Bayramda çalışırsan ne kazanırsın?",
+    "excerpt": "O günün ücreti bir iş karşılığı olmaksızın tam ödenir. (İş K. m.47)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Bayramda*",
+    "çalışırsan",
+    "ne kazanırsın?"
+  ],
+  "cover_teaser": "Ulusal bayram ve genel tatil ücreti.",
+  "slides": [
+    {
+      "heading": "Çalışmazsan",
+      "body": [
+        "O günün ücreti *bir iş karşılığı olmaksızın tam* ödenir."
+      ]
+    },
+    {
+      "heading": "Çalışırsan",
+      "body": [
+        "*Ayrıca* çalışılan her gün için *bir günlük ücret* daha ödenir."
+      ]
+    }
+  ]
+}

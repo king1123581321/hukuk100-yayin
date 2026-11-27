@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Gece vardiyası",
+    "*en fazla kaç saat*",
+    "sürebilir?"
+  ],
+  "subtitle": "İş K. m.69: İşçilerin gece çalışmaları yedibuçuk saati geçemez.",
+  "caption": "Gece vardiyası en fazla kaç saat sürebilir? Gece çalışmasının sınırı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Gece nedir?\n• En geç 20.00'de başlayıp en erken 06.00'ya kadar süren ve en fazla 11 saat olan dönem.\n\n📌 Sınır\n• İşçilerin gece çalışmaları 7,5 saati geçemez.\n• Turizm, özel güvenlik, sağlık gibi bazı işlerde istisna vardır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#geceçalışması",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Gece vardiyası en fazla kaç saat sürebilir?",
+    "excerpt": "En geç 20.00'de başlayıp en erken 06.00'ya kadar süren ve en fazla 11 saat olan dönem. (İş K. m.69)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Gece vardiyası",
+    "*en fazla kaç saat*",
+    "sürebilir?"
+  ],
+  "cover_teaser": "Gece çalışmasının sınırı.",
+  "slides": [
+    {
+      "heading": "Gece nedir?",
+      "body": [
+        "En geç *20.00'de* başlayıp en erken *06.00'ya* kadar süren ve en fazla 11 saat olan dönem."
+      ]
+    },
+    {
+      "heading": "Sınır",
+      "body": [
+        "İşçilerin gece çalışmaları *7,5 saati geçemez*.",
+        "Turizm, özel güvenlik, sağlık gibi bazı işlerde istisna vardır."
+      ]
+    }
+  ]
+}

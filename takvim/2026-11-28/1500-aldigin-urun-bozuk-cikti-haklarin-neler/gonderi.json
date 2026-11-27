@@ -1,0 +1,51 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Aldığın ürün",
+    "*bozuk* çıktı,",
+    "hakların neler?"
+  ],
+  "subtitle": "TKHK m.11: Ayıplı malda tüketici dönme, indirim, ücretsiz onarım veya değişim haklarından birini kullanır.",
+  "caption": "Aldığın ürün bozuk çıktı, hakların neler? Kanunda 4 seçimlik hak var. 👉 Kaydır, 2 adımda öğren.\n\n📌 Seçimlik haklar\n• Sözleşmeden dönme\n• Ayıp oranında bedelden indirim\n• Ücretsiz onarım\n• Ayıpsız misliyle değiştirme\n\n📌 Satıcı yükümlü\n• Satıcı, tüketicinin tercih ettiği talebi yerine getirmek zorundadır.\n• Onarım ve değişim üretici veya ithalatçıya karşı da kullanılabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tüketicihakları",
+    "#ayıplımal",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Aldığın ürün bozuk çıktı, hakların neler?",
+    "excerpt": "Sözleşmeden dönme (TKHK m.11)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Aldığın ürün",
+    "*bozuk* çıktı,",
+    "hakların neler?"
+  ],
+  "cover_teaser": "Kanunda 4 seçimlik hak var.",
+  "slides": [
+    {
+      "heading": "Seçimlik haklar",
+      "body": [
+        "Sözleşmeden *dönme*",
+        "Ayıp oranında *bedelden indirim*",
+        "*Ücretsiz onarım*",
+        "Ayıpsız misliyle *değiştirme*"
+      ]
+    },
+    {
+      "heading": "Satıcı yükümlü",
+      "body": [
+        "Satıcı, tüketicinin *tercih ettiği* talebi yerine getirmek zorundadır.",
+        "Onarım ve değişim üretici veya ithalatçıya karşı da kullanılabilir."
+      ]
+    }
+  ]
+}

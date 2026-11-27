@@ -1,0 +1,47 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "Hakarette",
+    "*şikâyet süresi*",
+    "değişti mi?"
+  ],
+  "subtitle": "TCK m.73: Şikâyete bağlı hakarette şikâyet süresi fiil tarihinden itibaren iki yılı geçemez.",
+  "caption": "Hakarette şikâyet süresi değişti mi? 2024 değişikliğiyle üst sınır geldi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Genel kural\n• Şikâyet 6 ay içinde, fiili ve faili öğrenmeden itibaren yapılır.\n\n📌 Hakaret için\n• Şikâyete bağlı hakaret suçunda süre, her hâlde fiilin gerçekleştiği tarihten itibaren 2 yılı geçemez.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#hakaret",
+    "#şikayet",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Hakarette şikâyet süresi değişti mi?",
+    "excerpt": "Şikâyet 6 ay içinde, fiili ve faili öğrenmeden itibaren yapılır. (TCK m.73)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Hakarette",
+    "*şikâyet süresi*",
+    "değişti mi?"
+  ],
+  "cover_teaser": "2024 değişikliğiyle üst sınır geldi.",
+  "slides": [
+    {
+      "heading": "Genel kural",
+      "body": [
+        "Şikâyet *6 ay içinde*, fiili ve faili öğrenmeden itibaren yapılır."
+      ]
+    },
+    {
+      "heading": "Hakaret için",
+      "body": [
+        "Şikâyete bağlı hakaret suçunda süre, her hâlde *fiilin gerçekleştiği tarihten itibaren 2 yılı* geçemez."
+      ]
+    }
+  ]
+}

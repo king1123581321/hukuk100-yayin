@@ -1,0 +1,47 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Ürünün kusuru",
+    "*1,5 yıl sonra*",
+    "çıktı, geç mi?"
+  ],
+  "subtitle": "TKHK m.12: Ayıplı maldan sorumluluk, teslimden itibaren iki yıllık zamanaşımına tabidir.",
+  "caption": "Ürünün kusuru 1,5 yıl sonra çıktı, geç mi? Ayıplı maldan sorumluluk süresi. 👉 Kaydır, 2 adımda öğren.\n\n📌 2 yıl\n• Ayıp sonradan çıksa bile sorumluluk, teslimden itibaren 2 yıllık zamanaşımına tabidir.\n\n📌 İstisna\n• Ayıp ağır kusur ya da hile ile gizlenmişse zamanaşımı uygulanmaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tüketicihakları",
+    "#zamanaşımı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ürünün kusuru 1,5 yıl sonra çıktı, geç mi?",
+    "excerpt": "Ayıp sonradan çıksa bile sorumluluk, teslimden itibaren 2 yıllık zamanaşımına tabidir. (TKHK m.12)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Ürünün kusuru",
+    "*1,5 yıl sonra*",
+    "çıktı, geç mi?"
+  ],
+  "cover_teaser": "Ayıplı maldan sorumluluk süresi.",
+  "slides": [
+    {
+      "heading": "2 yıl",
+      "body": [
+        "Ayıp sonradan çıksa bile sorumluluk, *teslimden itibaren 2 yıllık* zamanaşımına tabidir."
+      ]
+    },
+    {
+      "heading": "İstisna",
+      "body": [
+        "Ayıp *ağır kusur ya da hile* ile gizlenmişse zamanaşımı uygulanmaz."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "Evlilikte",
+    "*velayet*",
+    "kimde?"
+  ],
+  "subtitle": "TMK m.336: Evlilik devam ettiği sürece ana ve baba velayeti birlikte kullanır.",
+  "caption": "Evlilikte velayet kimde? Velayetin kullanımı duruma göre değişir. 👉 Kaydır, 2 adımda öğren.\n\n📌 Evlilik devam ederken\n• Ana ve baba velayeti birlikte kullanır.\n\n📌 Diğer durumlar\n• Ortak hayat sona ermişse hâkim velayeti eşlerden birine verebilir.\n• Boşanmada velayet çocuğun bırakıldığı taraftadır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#velayet",
+    "#ailehukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Evlilikte velayet kimde?",
+    "excerpt": "Ana ve baba velayeti birlikte kullanır. (TMK m.336)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Evlilikte",
+    "*velayet*",
+    "kimde?"
+  ],
+  "cover_teaser": "Velayetin kullanımı duruma göre değişir.",
+  "slides": [
+    {
+      "heading": "Evlilik devam ederken",
+      "body": [
+        "Ana ve baba velayeti *birlikte* kullanır."
+      ]
+    },
+    {
+      "heading": "Diğer durumlar",
+      "body": [
+        "Ortak hayat sona ermişse hâkim velayeti *eşlerden birine* verebilir.",
+        "Boşanmada velayet *çocuğun bırakıldığı* taraftadır."
+      ]
+    }
+  ]
+}

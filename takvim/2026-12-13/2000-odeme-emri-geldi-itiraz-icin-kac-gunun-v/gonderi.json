@@ -1,0 +1,48 @@
+{
+  "kicker": "İcra Hukuku",
+  "title_lines": [
+    "*Ödeme emri* geldi,",
+    "itiraz için",
+    "kaç günün var?"
+  ],
+  "subtitle": "İİK m.62: Borçlu itirazını ödeme emrinin tebliğinden itibaren yedi gün içinde bildirmelidir.",
+  "caption": "Ödeme emri geldi, itiraz için kaç günün var? İcra takibinde süre çok kısa. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süre\n• İtiraz, ödeme emrinin tebliğinden itibaren 7 gün içinde yapılmalıdır.\n\n📌 Nasıl?\n• Dilekçeyle veya sözlü olarak icra dairesine bildirilir.\n• Yurt içinde bir adres bildirmek zorunludur.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#icra",
+    "#ödemeemri",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ödeme emri geldi, itiraz için kaç günün var?",
+    "excerpt": "İtiraz, ödeme emrinin tebliğinden itibaren 7 gün içinde yapılmalıdır. (İİK m.62)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Ödeme emri* geldi,",
+    "itiraz için",
+    "kaç günün var?"
+  ],
+  "cover_teaser": "İcra takibinde süre çok kısa.",
+  "slides": [
+    {
+      "heading": "Süre",
+      "body": [
+        "İtiraz, ödeme emrinin *tebliğinden itibaren 7 gün içinde* yapılmalıdır."
+      ]
+    },
+    {
+      "heading": "Nasıl?",
+      "body": [
+        "*Dilekçeyle veya sözlü olarak* icra dairesine bildirilir.",
+        "Yurt içinde bir *adres bildirmek* zorunludur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Miras Hukuku",
+  "title_lines": [
+    "Seni mirastan",
+    "*tamamen*",
+    "çıkarabilirler mi?"
+  ],
+  "subtitle": "TMK m.506: Altsoyun saklı payı yasal miras payının yarısıdır.",
+  "caption": "Seni mirastan tamamen çıkarabilirler mi? Saklı pay, kanunun koruduğu kısım. 👉 Kaydır, 2 adımda öğren.\n\n📌 Saklı pay oranları\n• Altsoy: yasal payının yarısı\n• Ana-babadan her biri: yasal payın dörtte biri\n\n📌 Sağ kalan eş\n• Altsoy veya ana-baba ile mirasçıysa yasal payının tamamı, diğer hâllerde dörtte üçü.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#saklıpay",
+    "#mirashukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Seni mirastan tamamen çıkarabilirler mi?",
+    "excerpt": "Altsoy: yasal payının yarısı (TMK m.506)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Seni mirastan",
+    "*tamamen*",
+    "çıkarabilirler mi?"
+  ],
+  "cover_teaser": "Saklı pay, kanunun koruduğu kısım.",
+  "slides": [
+    {
+      "heading": "Saklı pay oranları",
+      "body": [
+        "Altsoy: yasal payının *yarısı*",
+        "Ana-babadan her biri: yasal payın *dörtte biri*"
+      ]
+    },
+    {
+      "heading": "Sağ kalan eş",
+      "body": [
+        "Altsoy veya ana-baba ile mirasçıysa yasal payının *tamamı*, diğer hâllerde *dörtte üçü*."
+      ]
+    }
+  ]
+}

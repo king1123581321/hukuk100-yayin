@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Muhakemesi",
+  "title_lines": [
+    "Gözaltında",
+    "*hukuki yardım*",
+    "isteyebilir misin?"
+  ],
+  "subtitle": "CMK m.147, 149: Müdafi seçemeyen şüpheliye istemi hâlinde baro tarafından müdafi görevlendirilir.",
+  "caption": "Gözaltında hukuki yardım isteyebilir misin? Müdafi hakkı engellenemez. 👉 Kaydır, 2 adımda öğren.\n\n📌 Hak\n• Şüpheli, soruşturma ve kovuşturmanın her aşamasında müdafi yardımından yararlanabilir.\n\n📌 Seçemiyorsan\n• Müdafi seçecek durumda değilsen ve istiyorsan baro tarafından görevlendirilir.\n• Müdafiin görüşme ve hukuki yardım hakkı kısıtlanamaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#müdafi",
+    "#cezamuhakemesi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Gözaltında hukuki yardım isteyebilir misin?",
+    "excerpt": "Şüpheli, soruşturma ve kovuşturmanın her aşamasında müdafi yardımından yararlanabilir. (CMK m.147, 149)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Gözaltında",
+    "*hukuki yardım*",
+    "isteyebilir misin?"
+  ],
+  "cover_teaser": "Müdafi hakkı engellenemez.",
+  "slides": [
+    {
+      "heading": "Hak",
+      "body": [
+        "Şüpheli, soruşturma ve kovuşturmanın *her aşamasında* müdafi yardımından yararlanabilir."
+      ]
+    },
+    {
+      "heading": "Seçemiyorsan",
+      "body": [
+        "Müdafi seçecek durumda değilsen ve istiyorsan *baro tarafından görevlendirilir*.",
+        "Müdafiin görüşme ve hukuki yardım hakkı *kısıtlanamaz*."
+      ]
+    }
+  ]
+}

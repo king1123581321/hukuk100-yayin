@@ -1,0 +1,48 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Bir alacak",
+    "*sonsuza kadar*",
+    "istenebilir mi?"
+  ],
+  "subtitle": "TBK m.146: Kanunda aksine hüküm yoksa her alacak on yıllık zamanaşımına tabidir.",
+  "caption": "Bir alacak sonsuza kadar istenebilir mi? Genel zamanaşımı süresini biliyor musun? 👉 Kaydır, 2 adımda öğren.\n\n📌 Genel kural\n• Kanunda aksi yoksa her alacak 10 yıllık zamanaşımına tabidir.\n\n📌 İstisnalar\n• Kira, ücret gibi dönemsel alacaklarda süre 5 yıldır.\n• Haksız fiil tazminatında ayrı süreler vardır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#zamanaşımı",
+    "#borçlarhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Bir alacak sonsuza kadar istenebilir mi?",
+    "excerpt": "Kanunda aksi yoksa her alacak 10 yıllık zamanaşımına tabidir. (TBK m.146)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Bir alacak",
+    "*sonsuza kadar*",
+    "istenebilir mi?"
+  ],
+  "cover_teaser": "Genel zamanaşımı süresini biliyor musun?",
+  "slides": [
+    {
+      "heading": "Genel kural",
+      "body": [
+        "Kanunda aksi yoksa her alacak *10 yıllık* zamanaşımına tabidir."
+      ]
+    },
+    {
+      "heading": "İstisnalar",
+      "body": [
+        "Kira, ücret gibi dönemsel alacaklarda süre *5 yıldır*.",
+        "Haksız fiil tazminatında ayrı süreler vardır."
+      ]
+    }
+  ]
+}

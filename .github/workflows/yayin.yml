@@ -1,0 +1,51 @@
+name: Hukuk 100 planlı yayın
+
+on:
+  schedule:
+    # TSİ = UTC+3 → 10:00, 15:00, 20:00 TSİ. GitHub zamanlayıcısı birkaç dakika–saat gecikebilir;
+    # publish.py 4 saatlik pencere ve state dosyasıyla bunu tolere eder, aynı gönderiyi iki kez atmaz.
+    - cron: "0 7 * * *"
+    - cron: "0 12 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Sadece dene (paylaşmadan)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Zamanı gelen gönderiyi paylaş
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+        run: python publish.py
+      - name: Yayın kaydını depoya yaz
+        if: always()
+        run: |
+          git config user.name "hukuk100-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/published.json || true
+          git diff --cached --quiet || (git commit -m "yayin kaydi: $(date -u +%F_%H%M)" && git push)

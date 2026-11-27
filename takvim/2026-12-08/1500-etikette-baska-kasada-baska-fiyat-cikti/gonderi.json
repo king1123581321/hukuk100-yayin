@@ -1,0 +1,47 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Etikette başka,",
+    "kasada başka",
+    "*fiyat* çıktı?"
+  ],
+  "subtitle": "TKHK m.54: Etiket ve kasa fiyatı farklıysa tüketici lehine olan fiyat uygulanır.",
+  "caption": "Etikette başka, kasada başka fiyat çıktı? Kanun bu durumda tüketiciden yana. 👉 Kaydır, 2 adımda öğren.\n\n📌 Etiket zorunlu\n• Satıştaki malda tüm vergiler dâhil fiyat ve birim fiyat görülebilir olmalıdır.\n\n📌 Fark varsa\n• Etiket ile kasa fiyatı farklıysa tüketici lehine olan fiyat uygulanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#etiketfiyatı",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Etikette başka, kasada başka fiyat çıktı?",
+    "excerpt": "Satıştaki malda tüm vergiler dâhil fiyat ve birim fiyat görülebilir olmalıdır. (TKHK m.54)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Etikette başka,",
+    "kasada başka",
+    "*fiyat* çıktı?"
+  ],
+  "cover_teaser": "Kanun bu durumda tüketiciden yana.",
+  "slides": [
+    {
+      "heading": "Etiket zorunlu",
+      "body": [
+        "Satıştaki malda *tüm vergiler dâhil* fiyat ve birim fiyat görülebilir olmalıdır."
+      ]
+    },
+    {
+      "heading": "Fark varsa",
+      "body": [
+        "Etiket ile kasa fiyatı farklıysa *tüketici lehine olan fiyat* uygulanır."
+      ]
+    }
+  ]
+}

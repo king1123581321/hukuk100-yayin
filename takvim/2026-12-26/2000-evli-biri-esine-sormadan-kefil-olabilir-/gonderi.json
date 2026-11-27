@@ -1,0 +1,49 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Evli biri",
+    "*eşine sormadan*",
+    "kefil olabilir mi?"
+  ],
+  "subtitle": "TBK m.584: Eşlerden biri, kural olarak diğerinin yazılı rızasıyla kefil olabilir.",
+  "caption": "Evli biri eşine sormadan kefil olabilir mi? Kefalette eşin rızası önemli. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Eşlerden biri, kural olarak diğerinin yazılı rızasıyla kefil olabilir.\n• Rıza sözleşmeden önce ya da en geç kurulurken verilmelidir.\n\n📌 İstisnalar\n• Ayrılık kararı veya yasal ayrı yaşama hakkı varsa rıza gerekmez.\n• Kanunda sayılan bazı ticari ve mesleki kefaletlerde de aranmaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kefalet",
+    "#eşinrızası",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Evli biri eşine sormadan kefil olabilir mi?",
+    "excerpt": "Eşlerden biri, kural olarak diğerinin yazılı rızasıyla kefil olabilir. (TBK m.584)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Evli biri",
+    "*eşine sormadan*",
+    "kefil olabilir mi?"
+  ],
+  "cover_teaser": "Kefalette eşin rızası önemli.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Eşlerden biri, kural olarak diğerinin *yazılı rızasıyla* kefil olabilir.",
+        "Rıza sözleşmeden *önce* ya da en geç kurulurken verilmelidir."
+      ]
+    },
+    {
+      "heading": "İstisnalar",
+      "body": [
+        "Ayrılık kararı veya yasal ayrı yaşama hakkı varsa rıza gerekmez.",
+        "Kanunda sayılan bazı *ticari ve mesleki* kefaletlerde de aranmaz."
+      ]
+    }
+  ]
+}

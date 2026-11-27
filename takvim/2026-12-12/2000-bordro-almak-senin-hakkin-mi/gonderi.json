@@ -1,0 +1,49 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Bordro* almak",
+    "senin",
+    "hakkın mı?"
+  ],
+  "subtitle": "İş K. m.37: İşveren işçiye ücret hesabını gösteren bir pusula vermek zorundadır.",
+  "caption": "Bordro almak senin hakkın mı? Ücret hesap pusulası zorunlu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• İşveren ödemelerde ücret hesabını gösteren imzalı veya işyeri işaretli bir pusula vermek zorundadır.\n\n📌 İçeriği\n• Ödeme günü ve ilgili dönem.\n• Fazla çalışma, tatil ücretleri gibi tüm eklemeler.\n• Vergi, sigorta, avans, icra gibi tüm kesintiler.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#bordro",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Bordro almak senin hakkın mı?",
+    "excerpt": "İşveren ödemelerde ücret hesabını gösteren imzalı veya işyeri işaretli bir pusula vermek zorundadır. (İş K. m.37)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Bordro* almak",
+    "senin",
+    "hakkın mı?"
+  ],
+  "cover_teaser": "Ücret hesap pusulası zorunlu.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "İşveren ödemelerde ücret hesabını gösteren *imzalı veya işyeri işaretli bir pusula* vermek zorundadır."
+      ]
+    },
+    {
+      "heading": "İçeriği",
+      "body": [
+        "Ödeme günü ve ilgili dönem.",
+        "Fazla çalışma, tatil ücretleri gibi *tüm eklemeler*.",
+        "Vergi, sigorta, avans, icra gibi *tüm kesintiler*."
+      ]
+    }
+  ]
+}

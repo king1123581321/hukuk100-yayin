@@ -1,0 +1,48 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "Türkiye'de",
+    "*evlenme yaşı*",
+    "kaç?"
+  ],
+  "subtitle": "TMK m.124: Erkek veya kadın onyedi yaşını doldurmadıkça evlenemez.",
+  "caption": "Türkiye'de evlenme yaşı kaç? Yaş sınırı ve istisnası. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Erkek veya kadın 17 yaşını doldurmadıkça evlenemez.\n\n📌 İstisna\n• Hâkim olağanüstü durumlarda ve pek önemli bir sebeple 16 yaşını doldurmuş olanın evlenmesine izin verebilir.\n• Mümkünse önce ana-baba veya vasi dinlenir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#evlilik",
+    "#ailehukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Türkiye'de evlenme yaşı kaç?",
+    "excerpt": "Erkek veya kadın 17 yaşını doldurmadıkça evlenemez. (TMK m.124)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Türkiye'de",
+    "*evlenme yaşı*",
+    "kaç?"
+  ],
+  "cover_teaser": "Yaş sınırı ve istisnası.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Erkek veya kadın *17 yaşını doldurmadıkça* evlenemez."
+      ]
+    },
+    {
+      "heading": "İstisna",
+      "body": [
+        "Hâkim *olağanüstü durumlarda* ve *pek önemli bir sebeple* 16 yaşını doldurmuş olanın evlenmesine izin verebilir.",
+        "Mümkünse önce ana-baba veya vasi dinlenir."
+      ]
+    }
+  ]
+}

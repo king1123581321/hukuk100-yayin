@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Muhakemesi",
+  "title_lines": [
+    "*Gözaltı*",
+    "en fazla",
+    "ne kadar sürer?"
+  ],
+  "subtitle": "CMK m.91: Gözaltı süresi, yakalama anından itibaren yirmidört saati geçemez.",
+  "caption": "Gözaltı en fazla ne kadar sürer? Bireysel suçlarda temel süre. 👉 Kaydır, 2 adımda öğren.\n\n📌 Temel süre\n• Gözaltı süresi, en yakın hâkime gönderilme süresi hariç, yakalama anından itibaren 24 saati geçemez.\n\n📌 Ek kurallar\n• Hâkime gönderilme için zorunlu süre 12 saatten fazla olamaz.\n• Toplu suçlarda savcı süreyi, her defasında bir günü geçmemek üzere 3 güne kadar uzatabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#gözaltı",
+    "#cezamuhakemesi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Gözaltı en fazla ne kadar sürer?",
+    "excerpt": "Gözaltı süresi, en yakın hâkime gönderilme süresi hariç, yakalama anından itibaren 24 saati geçemez. (CMK m.91)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Gözaltı*",
+    "en fazla",
+    "ne kadar sürer?"
+  ],
+  "cover_teaser": "Bireysel suçlarda temel süre.",
+  "slides": [
+    {
+      "heading": "Temel süre",
+      "body": [
+        "Gözaltı süresi, en yakın hâkime gönderilme süresi hariç, yakalama anından itibaren *24 saati geçemez*."
+      ]
+    },
+    {
+      "heading": "Ek kurallar",
+      "body": [
+        "Hâkime gönderilme için zorunlu süre *12 saatten fazla olamaz*.",
+        "Toplu suçlarda savcı süreyi, her defasında bir günü geçmemek üzere *3 güne kadar* uzatabilir."
+      ]
+    }
+  ]
+}

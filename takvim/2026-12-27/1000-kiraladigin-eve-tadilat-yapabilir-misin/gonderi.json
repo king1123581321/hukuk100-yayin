@@ -1,0 +1,47 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Kiraladığın eve",
+    "*tadilat* yapabilir",
+    "misin?"
+  ],
+  "subtitle": "TBK m.321: Kiracı, kiraya verenin yazılı rızasıyla kiralananda yenilik ve değişiklik yapabilir.",
+  "caption": "Kiraladığın eve tadilat yapabilir misin? Değişiklik için yazılı izin gerekir. 👉 Kaydır, 2 adımda öğren.\n\n📌 Yazılı rıza\n• Kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir.\n\n📌 Eski hâle getirme\n• Rıza veren kiraya veren, yazılı olarak kararlaştırılmadıkça eski hâle getirmeyi isteyemez.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tadilat",
+    "#kiracı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kiraladığın eve tadilat yapabilir misin?",
+    "excerpt": "Kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir. (TBK m.321)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kiraladığın eve",
+    "*tadilat* yapabilir",
+    "misin?"
+  ],
+  "cover_teaser": "Değişiklik için yazılı izin gerekir.",
+  "slides": [
+    {
+      "heading": "Yazılı rıza",
+      "body": [
+        "Kiracı, kiraya verenin *yazılı rızasıyla* yenilik ve değişiklik yapabilir."
+      ]
+    },
+    {
+      "heading": "Eski hâle getirme",
+      "body": [
+        "Rıza veren kiraya veren, *yazılı olarak kararlaştırılmadıkça* eski hâle getirmeyi isteyemez."
+      ]
+    }
+  ]
+}

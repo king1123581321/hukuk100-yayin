@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Doğum izni*",
+    "toplam",
+    "kaç hafta?"
+  ],
+  "subtitle": "İş K. m.74: Kadın işçilerin doğumdan önce sekiz ve sonra onaltı hafta, toplam yirmidört hafta çalıştırılmaması esastır.",
+  "caption": "Doğum izni toplam kaç hafta? 2026 değişikliğiyle süreler güncellendi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süre\n• Doğumdan önce 8, doğumdan sonra 16 hafta: toplam 24 hafta.\n• Çoğul gebelikte doğum öncesine 2 hafta eklenir.\n\n📌 Esneklik\n• Sağlık durumu uygunsa hekim onayıyla doğumdan önceki 2 haftaya kadar çalışılabilir; bu süre doğum sonrasına eklenir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#doğumizni",
+    "#annehakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Doğum izni toplam kaç hafta?",
+    "excerpt": "Doğumdan önce 8, doğumdan sonra 16 hafta: toplam 24 hafta. (İş K. m.74)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Doğum izni*",
+    "toplam",
+    "kaç hafta?"
+  ],
+  "cover_teaser": "2026 değişikliğiyle süreler güncellendi.",
+  "slides": [
+    {
+      "heading": "Süre",
+      "body": [
+        "Doğumdan önce *8*, doğumdan sonra *16 hafta*: toplam *24 hafta*.",
+        "Çoğul gebelikte doğum öncesine *2 hafta* eklenir."
+      ]
+    },
+    {
+      "heading": "Esneklik",
+      "body": [
+        "Sağlık durumu uygunsa hekim onayıyla doğumdan önceki *2 haftaya kadar* çalışılabilir; bu süre doğum sonrasına eklenir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Uğradığın zarar için",
+    "*ne kadar süren*",
+    "var?"
+  ],
+  "subtitle": "TBK m.72: Tazminat istemi öğrenmeden itibaren iki, her hâlde fiilden itibaren on yılda zamanaşımına uğrar.",
+  "caption": "Uğradığın zarar için ne kadar süren var? Haksız fiilde iki ayrı süre işler. 👉 Kaydır, 2 adımda öğren.\n\n📌 2 yıl\n• Zararı ve tazminat yükümlüsünü öğrendiğin tarihten itibaren 2 yıl.\n\n📌 10 yıl\n• Her hâlde fiilin işlendiği tarihten itibaren 10 yıl.\n• Fiil daha uzun ceza zamanaşımı olan bir suçsa o süre uygulanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tazminat",
+    "#zamanaşımı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Uğradığın zarar için ne kadar süren var?",
+    "excerpt": "Zararı ve tazminat yükümlüsünü öğrendiğin tarihten itibaren 2 yıl. (TBK m.72)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Uğradığın zarar için",
+    "*ne kadar süren*",
+    "var?"
+  ],
+  "cover_teaser": "Haksız fiilde iki ayrı süre işler.",
+  "slides": [
+    {
+      "heading": "2 yıl",
+      "body": [
+        "Zararı ve tazminat yükümlüsünü *öğrendiğin tarihten* itibaren 2 yıl."
+      ]
+    },
+    {
+      "heading": "10 yıl",
+      "body": [
+        "Her hâlde *fiilin işlendiği tarihten* itibaren 10 yıl.",
+        "Fiil daha uzun ceza zamanaşımı olan bir suçsa *o süre* uygulanır."
+      ]
+    }
+  ]
+}

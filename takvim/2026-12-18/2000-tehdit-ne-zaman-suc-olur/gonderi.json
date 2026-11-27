@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "*Tehdit* ne zaman",
+    "suç",
+    "olur?"
+  ],
+  "subtitle": "TCK m.106: Hayata, vücut veya cinsel dokunulmazlığa saldırıdan bahisle tehdit suçtur.",
+  "caption": "Tehdit ne zaman suç olur? Tehdit suçunun unsurları. 👉 Kaydır, 2 adımda öğren.\n\n📌 Hayata ve vücuda yönelik\n• Kişiyi kendisine veya yakınının hayatına, vücut veya cinsel dokunulmazlığına saldırı gerçekleştireceğinden bahisle tehdit.\n\n📌 Malvarlığına yönelik\n• Büyük bir zarara uğratacağından bahisle tehdit, mağdurun şikâyeti üzerine cezalandırılır.\n• Silahla işlenmesi gibi hâllerde ceza artar.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tehdit",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Tehdit ne zaman suç olur?",
+    "excerpt": "TCK m.106: Hayata, vücut veya cinsel dokunulmazlığa saldırıdan bahisle tehdit suçtur.",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Tehdit* ne zaman",
+    "suç",
+    "olur?"
+  ],
+  "cover_teaser": "Tehdit suçunun unsurları.",
+  "slides": [
+    {
+      "heading": "Hayata ve vücuda yönelik",
+      "body": [
+        "Kişiyi kendisine veya yakınının hayatına, vücut veya cinsel dokunulmazlığına *saldırı gerçekleştireceğinden bahisle* tehdit."
+      ]
+    },
+    {
+      "heading": "Malvarlığına yönelik",
+      "body": [
+        "*Büyük bir zarara uğratacağından* bahisle tehdit, mağdurun *şikâyeti üzerine* cezalandırılır.",
+        "Silahla işlenmesi gibi hâllerde ceza artar."
+      ]
+    }
+  ]
+}

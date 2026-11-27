@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Ev sahibi arızayı",
+    "*gidermezse*",
+    "ne olur?"
+  ],
+  "subtitle": "TBK m.306: Süresinde giderilmeyen ayıbı kiracı, kiraya veren hesabına gidertebilir.",
+  "caption": "Ev sahibi arızayı gidermezse ne olur? Uygun süre verip sonucu beklemelisin. 👉 Kaydır, 2 adımda öğren.\n\n📌 Uygun süre ver\n• Kiracı ayıbın uygun bir sürede giderilmesini ister.\n\n📌 Giderilmezse\n• Ayıbı kiraya veren hesabına gidertebilir, bedelini kiradan indirebilirsin.\n• Kullanımı önemli ölçüde engelleyen ayıp giderilmezse sözleşmeyi feshedebilirsin.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiracıhakları",
+    "#tadilat",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ev sahibi arızayı gidermezse ne olur?",
+    "excerpt": "Kiracı ayıbın uygun bir sürede giderilmesini ister. (TBK m.306)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Ev sahibi arızayı",
+    "*gidermezse*",
+    "ne olur?"
+  ],
+  "cover_teaser": "Uygun süre verip sonucu beklemelisin.",
+  "slides": [
+    {
+      "heading": "Uygun süre ver",
+      "body": [
+        "Kiracı ayıbın *uygun bir sürede* giderilmesini ister."
+      ]
+    },
+    {
+      "heading": "Giderilmezse",
+      "body": [
+        "Ayıbı *kiraya veren hesabına* gidertebilir, bedelini kiradan indirebilirsin.",
+        "Kullanımı önemli ölçüde engelleyen ayıp giderilmezse *sözleşmeyi feshedebilirsin*."
+      ]
+    }
+  ]
+}

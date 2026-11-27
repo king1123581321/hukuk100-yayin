@@ -1,0 +1,47 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Kira süresi bitti,",
+    "sözleşme",
+    "*kendiliğinden* uzar mı?"
+  ],
+  "subtitle": "TBK m.347: Kiracı en az onbeş gün önce bildirmezse sözleşme aynı koşullarla bir yıl uzar.",
+  "caption": "Kira süresi bitti, sözleşme kendiliğinden uzar mı? Konut ve çatılı işyerinde özel kural var. 👉 Kaydır, 2 adımda öğren.\n\n📌 1 yıl uzama\n• Kiracı süre bitiminden en az 15 gün önce bildirmezse sözleşme 1 yıl uzar.\n\n📌 Kiraya veren\n• Kiraya veren, sürenin bitmesine dayanarak sözleşmeyi sona erdiremez.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kirasözleşmesi",
+    "#kiracı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kira süresi bitti, sözleşme kendiliğinden uzar mı?",
+    "excerpt": "Kiracı süre bitiminden en az 15 gün önce bildirmezse sözleşme 1 yıl uzar. (TBK m.347)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kira süresi bitti,",
+    "sözleşme",
+    "*kendiliğinden* uzar mı?"
+  ],
+  "cover_teaser": "Konut ve çatılı işyerinde özel kural var.",
+  "slides": [
+    {
+      "heading": "1 yıl uzama",
+      "body": [
+        "Kiracı süre bitiminden *en az 15 gün önce* bildirmezse sözleşme *1 yıl* uzar."
+      ]
+    },
+    {
+      "heading": "Kiraya veren",
+      "body": [
+        "Kiraya veren, *sürenin bitmesine dayanarak* sözleşmeyi sona erdiremez."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Garanti süresi",
+    "*en az kaç yıl*",
+    "olmalı?"
+  ],
+  "subtitle": "TKHK m.56: Garanti süresi malın teslim tarihinden itibaren asgari iki yıldır.",
+  "caption": "Garanti süresi en az kaç yıl olmalı? Garanti belgesi zorunlu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• Garanti süresi, malın teslim tarihinden başlamak üzere asgari 2 yıldır.\n\n📌 Sorumluluk\n• Belgeyi üretici ve ithalatçı düzenler, tüketiciye verilmesinden satıcı sorumludur.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#garanti",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Garanti süresi en az kaç yıl olmalı?",
+    "excerpt": "Garanti süresi, malın teslim tarihinden başlamak üzere asgari 2 yıldır. (TKHK m.56)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Garanti süresi",
+    "*en az kaç yıl*",
+    "olmalı?"
+  ],
+  "cover_teaser": "Garanti belgesi zorunlu.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "Garanti süresi, malın teslim tarihinden başlamak üzere *asgari 2 yıldır*."
+      ]
+    },
+    {
+      "heading": "Sorumluluk",
+      "body": [
+        "Belgeyi üretici ve ithalatçı düzenler, tüketiciye verilmesinden *satıcı* sorumludur."
+      ]
+    }
+  ]
+}

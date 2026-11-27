@@ -1,0 +1,49 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Kira her ay",
+    "*hangi gün*",
+    "ödenmeli?"
+  ],
+  "subtitle": "TBK m.314: Kira bedeli, aksine sözleşme ve yerel âdet yoksa her ayın sonunda ödenir.",
+  "caption": "Kira her ay hangi gün ödenmeli? Sözleşmede yazmıyorsa kanun ne diyor? 👉 Kaydır, 2 adımda öğren.\n\n📌 Kanundaki kural\n• Aksine sözleşme ve yerel âdet yoksa kira her ayın sonunda ödenir.\n• En geç kira süresinin bitiminde ödenmelidir.\n\n📌 Yan giderler\n• Gerekiyorsa yan giderler de aynı zamanda ödenir.\n• Sözleşmede farklı bir gün kararlaştırılabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#kiraödemesi",
+    "#kiracı",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kira her ay hangi gün ödenmeli?",
+    "excerpt": "Aksine sözleşme ve yerel âdet yoksa kira her ayın sonunda ödenir. (TBK m.314)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kira her ay",
+    "*hangi gün*",
+    "ödenmeli?"
+  ],
+  "cover_teaser": "Sözleşmede yazmıyorsa kanun ne diyor?",
+  "slides": [
+    {
+      "heading": "Kanundaki kural",
+      "body": [
+        "Aksine sözleşme ve yerel âdet yoksa kira *her ayın sonunda* ödenir.",
+        "En geç kira süresinin bitiminde ödenmelidir."
+      ]
+    },
+    {
+      "heading": "Yan giderler",
+      "body": [
+        "Gerekiyorsa yan giderler de *aynı zamanda* ödenir.",
+        "Sözleşmede farklı bir gün kararlaştırılabilir."
+      ]
+    }
+  ]
+}

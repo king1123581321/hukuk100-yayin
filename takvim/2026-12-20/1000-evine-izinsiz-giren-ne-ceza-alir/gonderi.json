@@ -1,0 +1,49 @@
+{
+  "kicker": "Ceza Hukuku",
+  "title_lines": [
+    "Evine",
+    "*izinsiz giren*",
+    "ne ceza alır?"
+  ],
+  "subtitle": "TCK m.116: Bir kimsenin konutuna rızasına aykırı olarak giren kişi şikâyet üzerine cezalandırılır.",
+  "caption": "Evine izinsiz giren ne ceza alır? Konut dokunulmazlığının ihlali. 👉 Kaydır, 2 adımda öğren.\n\n📌 Suç\n• Bir kimsenin konutuna veya eklentilerine rızasına aykırı girmek.\n• Rızayla girip çıkmamak da suçtur.\n\n📌 Usul\n• Kovuşturma mağdurun şikâyetine bağlıdır.\n• Suç uzlaştırma kapsamındadır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#konutdokunulmazlığı",
+    "#cezahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Evine izinsiz giren ne ceza alır?",
+    "excerpt": "Bir kimsenin konutuna veya eklentilerine rızasına aykırı girmek. (TCK m.116)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Evine",
+    "*izinsiz giren*",
+    "ne ceza alır?"
+  ],
+  "cover_teaser": "Konut dokunulmazlığının ihlali.",
+  "slides": [
+    {
+      "heading": "Suç",
+      "body": [
+        "Bir kimsenin konutuna veya eklentilerine *rızasına aykırı* girmek.",
+        "Rızayla girip *çıkmamak* da suçtur."
+      ]
+    },
+    {
+      "heading": "Usul",
+      "body": [
+        "Kovuşturma mağdurun *şikâyetine* bağlıdır.",
+        "Suç uzlaştırma kapsamındadır."
+      ]
+    }
+  ]
+}

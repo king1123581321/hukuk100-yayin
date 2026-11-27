@@ -1,0 +1,49 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Tüketici sorununda",
+    "*nereye*",
+    "başvurmalısın?"
+  ],
+  "subtitle": "TKHK m.68: Parasal sınırın altındaki uyuşmazlıklarda tüketici hakem heyetine başvuru zorunludur.",
+  "caption": "Tüketici sorununda nereye başvurmalısın? Tüketici hakem heyetleri ücretsiz başvuru yoludur. 👉 Kaydır, 2 adımda öğren.\n\n📌 Zorunlu başvuru\n• Belirli bir parasal sınırın altındaki uyuşmazlıklarda tüketici hakem heyetine başvuru zorunludur.\n• Sınır her yıl güncellenir.\n\n📌 Nereye?\n• Yerleşim yerindeki veya işlemin yapıldığı yerdeki heyete.\n• Heyet yoksa ilçe kaymakamlığına.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tüketicihakemheyeti",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Tüketici sorununda nereye başvurmalısın?",
+    "excerpt": "Belirli bir parasal sınırın altındaki uyuşmazlıklarda tüketici hakem heyetine başvuru zorunludur. (TKHK m.68)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Tüketici sorununda",
+    "*nereye*",
+    "başvurmalısın?"
+  ],
+  "cover_teaser": "Tüketici hakem heyetleri ücretsiz başvuru yoludur.",
+  "slides": [
+    {
+      "heading": "Zorunlu başvuru",
+      "body": [
+        "Belirli bir parasal sınırın altındaki uyuşmazlıklarda *tüketici hakem heyetine* başvuru zorunludur.",
+        "Sınır her yıl güncellenir."
+      ]
+    },
+    {
+      "heading": "Nereye?",
+      "body": [
+        "Yerleşim yerindeki *veya* işlemin yapıldığı yerdeki heyete.",
+        "Heyet yoksa *ilçe kaymakamlığına*."
+      ]
+    }
+  ]
+}

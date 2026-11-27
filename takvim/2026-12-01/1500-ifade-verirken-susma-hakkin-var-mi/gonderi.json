@@ -1,0 +1,48 @@
+{
+  "kicker": "Ceza Muhakemesi",
+  "title_lines": [
+    "İfade verirken",
+    "*susma hakkın*",
+    "var mı?"
+  ],
+  "subtitle": "CMK m.147: Şüpheliye, yüklenen suç hakkında açıklamada bulunmamasının kanuni hakkı olduğu söylenir.",
+  "caption": "İfade verirken susma hakkın var mı? Kanun bu hakkın sana bildirilmesini şart koşar. 👉 Kaydır, 2 adımda öğren.\n\n📌 Susma hakkı\n• Şüpheliye, yüklenen suç hakkında açıklama yapmamanın kanuni hakkı olduğu söylenir.\n\n📌 İstisna\n• Kimliğe ilişkin sorulara doğru cevap vermek zorunludur.\n• Lehine olan delillerin toplanmasını isteyebilirsin.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#susmahakkı",
+    "#cezamuhakemesi",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İfade verirken susma hakkın var mı?",
+    "excerpt": "Şüpheliye, yüklenen suç hakkında açıklama yapmamanın kanuni hakkı olduğu söylenir. (CMK m.147)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İfade verirken",
+    "*susma hakkın*",
+    "var mı?"
+  ],
+  "cover_teaser": "Kanun bu hakkın sana bildirilmesini şart koşar.",
+  "slides": [
+    {
+      "heading": "Susma hakkı",
+      "body": [
+        "Şüpheliye, yüklenen suç hakkında *açıklama yapmamanın kanuni hakkı* olduğu söylenir."
+      ]
+    },
+    {
+      "heading": "İstisna",
+      "body": [
+        "*Kimliğe ilişkin* sorulara doğru cevap vermek zorunludur.",
+        "Lehine olan delillerin toplanmasını isteyebilirsin."
+      ]
+    }
+  ]
+}

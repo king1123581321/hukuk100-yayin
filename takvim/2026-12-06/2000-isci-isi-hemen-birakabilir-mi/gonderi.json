@@ -1,0 +1,50 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "İşçi işi",
+    "*hemen* bırakabilir",
+    "mi?"
+  ],
+  "subtitle": "İş K. m.24: İşçi, kanunda sayılan hâllerde iş sözleşmesini bildirim süresini beklemeden feshedebilir.",
+  "caption": "İşçi işi hemen bırakabilir mi? Haklı nedenle derhal fesih hakkı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Bazı haklı nedenler\n• İşveren işçiyi sözleşmede esaslı noktada yanıltmışsa.\n• İşçinin onuruna dokunan söz/davranış ya da cinsel taciz varsa.\n• İşyerinde tacize uğrayıp bildirmesine rağmen önlem alınmamışsa.\n\n📌 Sonuç\n• İşçi sözleşmeyi bildirim süresini beklemeden feshedebilir.\n• Sağlık sebepleri de kanunda ayrıca sayılmıştır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#haklıfesih",
+    "#işçihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İşçi işi hemen bırakabilir mi?",
+    "excerpt": "İşveren işçiyi sözleşmede esaslı noktada yanıltmışsa. (İş K. m.24)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İşçi işi",
+    "*hemen* bırakabilir",
+    "mi?"
+  ],
+  "cover_teaser": "Haklı nedenle derhal fesih hakkı.",
+  "slides": [
+    {
+      "heading": "Bazı haklı nedenler",
+      "body": [
+        "İşveren işçiyi sözleşmede *esaslı noktada yanıltmışsa*.",
+        "İşçinin onuruna dokunan söz/davranış ya da *cinsel taciz* varsa.",
+        "İşyerinde tacize uğrayıp bildirmesine rağmen *önlem alınmamışsa*."
+      ]
+    },
+    {
+      "heading": "Sonuç",
+      "body": [
+        "İşçi sözleşmeyi *bildirim süresini beklemeden* feshedebilir.",
+        "Sağlık sebepleri de kanunda ayrıca sayılmıştır."
+      ]
+    }
+  ]
+}

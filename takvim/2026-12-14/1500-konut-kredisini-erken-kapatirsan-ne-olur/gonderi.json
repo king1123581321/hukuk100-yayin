@@ -1,0 +1,48 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Konut kredisini",
+    "*erken kapatırsan*",
+    "ne olur?"
+  ],
+  "subtitle": "TKHK m.37: Konut finansmanında erken ödemede gerekli faiz ve maliyet indirimi yapılır.",
+  "caption": "Konut kredisini erken kapatırsan ne olur? Erken ödemede indirim hakkın var. 👉 Kaydır, 2 adımda öğren.\n\n📌 İndirim\n• Borcun bir kısmını ya da tamamını erken ödeyebilirsin.\n• Kuruluş, erken ödenen tutara göre faiz ve maliyet indirimi yapmak zorundadır.\n\n📌 Erken ödeme tazminatı\n• Faiz sabitse ve sözleşmede yer alıyorsa kuruluş erken ödeme tazminatı isteyebilir; bunun yasal sınırları vardır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#konutkredisi",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Konut kredisini erken kapatırsan ne olur?",
+    "excerpt": "Borcun bir kısmını ya da tamamını erken ödeyebilirsin. (TKHK m.37)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Konut kredisini",
+    "*erken kapatırsan*",
+    "ne olur?"
+  ],
+  "cover_teaser": "Erken ödemede indirim hakkın var.",
+  "slides": [
+    {
+      "heading": "İndirim",
+      "body": [
+        "Borcun bir kısmını ya da tamamını erken ödeyebilirsin.",
+        "Kuruluş, erken ödenen tutara göre *faiz ve maliyet indirimi* yapmak zorundadır."
+      ]
+    },
+    {
+      "heading": "Erken ödeme tazminatı",
+      "body": [
+        "Faiz sabitse ve sözleşmede yer alıyorsa kuruluş *erken ödeme tazminatı* isteyebilir; bunun yasal sınırları vardır."
+      ]
+    }
+  ]
+}

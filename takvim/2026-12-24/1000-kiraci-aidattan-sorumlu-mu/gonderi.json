@@ -1,0 +1,48 @@
+{
+  "kicker": "Kat Mülkiyeti",
+  "title_lines": [
+    "Kiracı",
+    "*aidattan*",
+    "sorumlu mu?"
+  ],
+  "subtitle": "KMK m.22: Kiracının ortak gider sorumluluğu, ödemekle yükümlü olduğu kira miktarı ile sınırlıdır.",
+  "caption": "Kiracı aidattan sorumlu mu? Kat Mülkiyeti Kanunu bu konuda açık. 👉 Kaydır, 2 adımda öğren.\n\n📌 Birlikte sorumluluk\n• Bağımsız bölümde kira ile oturan, kat malikinin gider ve avans borcundan müteselsilen sorumludur.\n\n📌 Sınır\n• Kiracının sorumluluğu ödemekle yükümlü olduğu kira miktarı ile sınırlıdır.\n• Yaptığı ödeme kira borcundan düşülür.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#aidat",
+    "#katmülkiyeti",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=634&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Kiracı aidattan sorumlu mu?",
+    "excerpt": "Bağımsız bölümde kira ile oturan, kat malikinin gider ve avans borcundan müteselsilen sorumludur. (KMK m.22)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Kiracı",
+    "*aidattan*",
+    "sorumlu mu?"
+  ],
+  "cover_teaser": "Kat Mülkiyeti Kanunu bu konuda açık.",
+  "slides": [
+    {
+      "heading": "Birlikte sorumluluk",
+      "body": [
+        "Bağımsız bölümde kira ile oturan, kat malikinin gider ve avans borcundan *müteselsilen sorumludur*."
+      ]
+    },
+    {
+      "heading": "Sınır",
+      "body": [
+        "Kiracının sorumluluğu *ödemekle yükümlü olduğu kira miktarı* ile sınırlıdır.",
+        "Yaptığı ödeme *kira borcundan düşülür*."
+      ]
+    }
+  ]
+}

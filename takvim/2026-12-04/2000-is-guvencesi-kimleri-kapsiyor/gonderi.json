@@ -1,0 +1,50 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*İş güvencesi*",
+    "kimleri",
+    "kapsıyor?"
+  ],
+  "subtitle": "İş K. m.18: Otuz veya daha fazla işçili işyerinde altı aylık kıdemi olan işçinin feshi geçerli sebebe dayanmalıdır.",
+  "caption": "İş güvencesi kimleri kapsıyor? Geçerli sebep şartı herkes için değil. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• 30 veya daha fazla işçi çalıştıran işyeri.\n• En az 6 aylık kıdem.\n• Belirsiz süreli iş sözleşmesi.\n\n📌 Geçerli sebep değildir\n• Sendika üyeliği, yetkili makamlara başvurmak.\n• Irk, cinsiyet, medeni hâl, hamilelik, din, siyasi görüş gibi nedenler.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#işgüvencesi",
+    "#işehuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İş güvencesi kimleri kapsıyor?",
+    "excerpt": "30 veya daha fazla işçi çalıştıran işyeri. (İş K. m.18)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*İş güvencesi*",
+    "kimleri",
+    "kapsıyor?"
+  ],
+  "cover_teaser": "Geçerli sebep şartı herkes için değil.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "*30 veya daha fazla* işçi çalıştıran işyeri.",
+        "En az *6 aylık* kıdem.",
+        "*Belirsiz süreli* iş sözleşmesi."
+      ]
+    },
+    {
+      "heading": "Geçerli sebep değildir",
+      "body": [
+        "Sendika üyeliği, yetkili makamlara başvurmak.",
+        "Irk, cinsiyet, medeni hâl, hamilelik, din, siyasi görüş gibi nedenler."
+      ]
+    }
+  ]
+}

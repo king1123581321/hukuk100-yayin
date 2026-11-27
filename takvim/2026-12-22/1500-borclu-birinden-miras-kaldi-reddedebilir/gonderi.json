@@ -1,0 +1,48 @@
+{
+  "kicker": "Miras Hukuku",
+  "title_lines": [
+    "Borçlu birinden",
+    "miras kaldı,",
+    "*reddedebilir* misin?"
+  ],
+  "subtitle": "TMK m.605-606: Miras üç ay içinde reddolunabilir.",
+  "caption": "Borçlu birinden miras kaldı, reddedebilir misin? Mirası reddetmenin süresi kısa. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süre\n• Miras 3 ay içinde reddedilebilir.\n• Süre, yasal mirasçı için kural olarak ölümü öğrendiği tarihten işler.\n\n📌 Kendiliğinden ret\n• Ölüm tarihinde mirasbırakanın ödemeden aczi açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#mirasınreddi",
+    "#mirashukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Borçlu birinden miras kaldı, reddedebilir misin?",
+    "excerpt": "Miras 3 ay içinde reddedilebilir. (TMK m.605-606)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Borçlu birinden",
+    "miras kaldı,",
+    "*reddedebilir* misin?"
+  ],
+  "cover_teaser": "Mirası reddetmenin süresi kısa.",
+  "slides": [
+    {
+      "heading": "Süre",
+      "body": [
+        "Miras *3 ay içinde* reddedilebilir.",
+        "Süre, yasal mirasçı için kural olarak *ölümü öğrendiği* tarihten işler."
+      ]
+    },
+    {
+      "heading": "Kendiliğinden ret",
+      "body": [
+        "Ölüm tarihinde mirasbırakanın *ödemeden aczi* açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır."
+      ]
+    }
+  ]
+}

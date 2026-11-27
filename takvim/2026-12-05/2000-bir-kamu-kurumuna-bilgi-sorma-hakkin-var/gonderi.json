@@ -1,0 +1,47 @@
+{
+  "kicker": "İdare Hukuku",
+  "title_lines": [
+    "Bir kamu kurumuna",
+    "*bilgi sorma*",
+    "hakkın var mı?"
+  ],
+  "subtitle": "Bilgi Edinme K. m.4: Herkes bilgi edinme hakkına sahiptir.",
+  "caption": "Bir kamu kurumuna bilgi sorma hakkın var mı? Bilgi edinme hakkı herkesin. 👉 Kaydır, 2 adımda öğren.\n\n📌 Hak\n• Herkes bilgi edinme hakkına sahiptir.\n\n📌 Yabancılar\n• Türkiye'de ikamet eden yabancılar, istenen bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesiyle yararlanır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#bilgiedinme",
+    "#vatandaşlık",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4982&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Bir kamu kurumuna bilgi sorma hakkın var mı?",
+    "excerpt": "Herkes bilgi edinme hakkına sahiptir. (Bilgi Edinme K. m.4)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Bir kamu kurumuna",
+    "*bilgi sorma*",
+    "hakkın var mı?"
+  ],
+  "cover_teaser": "Bilgi edinme hakkı herkesin.",
+  "slides": [
+    {
+      "heading": "Hak",
+      "body": [
+        "*Herkes* bilgi edinme hakkına sahiptir."
+      ]
+    },
+    {
+      "heading": "Yabancılar",
+      "body": [
+        "Türkiye'de ikamet eden yabancılar, istenen bilgi *kendileriyle veya faaliyet alanlarıyla ilgili* olmak kaydıyla ve karşılıklılık ilkesiyle yararlanır."
+      ]
+    }
+  ]
+}

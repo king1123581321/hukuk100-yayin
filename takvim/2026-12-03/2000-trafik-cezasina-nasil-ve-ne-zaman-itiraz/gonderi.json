@@ -1,0 +1,49 @@
+{
+  "kicker": "İdare Hukuku",
+  "title_lines": [
+    "*Trafik cezasına*",
+    "nasıl ve ne zaman",
+    "itiraz edilir?"
+  ],
+  "subtitle": "Kabahatler K. m.27: İdari para cezasına tebliğden itibaren en geç onbeş gün içinde başvurulabilir.",
+  "caption": "Trafik cezasına nasıl ve ne zaman itiraz edilir? İdari para cezalarına itiraz yolu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süre\n• Kararın tebliğinden itibaren en geç 15 gün içinde.\n• Süre geçerse karar kesinleşir.\n\n📌 Nereye?\n• Sulh ceza hâkimliğine dilekçeyle başvurulur.\n• Mücbir sebep varsa kalkmasından itibaren 7 gün içinde başvurulabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#trafikcezası",
+    "#itiraz",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5326&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Trafik cezasına nasıl ve ne zaman itiraz edilir?",
+    "excerpt": "Kararın tebliğinden itibaren en geç 15 gün içinde. (Kabahatler K. m.27)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Trafik cezasına*",
+    "nasıl ve ne zaman",
+    "itiraz edilir?"
+  ],
+  "cover_teaser": "İdari para cezalarına itiraz yolu.",
+  "slides": [
+    {
+      "heading": "Süre",
+      "body": [
+        "Kararın tebliğinden itibaren *en geç 15 gün içinde*.",
+        "Süre geçerse karar *kesinleşir*."
+      ]
+    },
+    {
+      "heading": "Nereye?",
+      "body": [
+        "*Sulh ceza hâkimliğine* dilekçeyle başvurulur.",
+        "Mücbir sebep varsa kalkmasından itibaren *7 gün* içinde başvurulabilir."
+      ]
+    }
+  ]
+}

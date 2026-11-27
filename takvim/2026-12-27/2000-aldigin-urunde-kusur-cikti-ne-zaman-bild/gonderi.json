@@ -1,0 +1,48 @@
+{
+  "kicker": "Borçlar Hukuku",
+  "title_lines": [
+    "Aldığın üründe",
+    "kusur çıktı,",
+    "*ne zaman* bildirmeli?"
+  ],
+  "subtitle": "TBK m.223: Alıcı ayıbı uygun bir süre içinde satıcıya bildirmek zorundadır.",
+  "caption": "Aldığın üründe kusur çıktı, ne zaman bildirmeli? Gözden geçirme ve bildirim külfeti. 👉 Kaydır, 2 adımda öğren.\n\n📌 Gözden geçir, bildir\n• Alıcı, satılanı imkân bulur bulmaz gözden geçirip ayıbı uygun sürede bildirmelidir.\n\n📌 Gizli ayıp\n• Olağan incelemeyle anlaşılamayan ayıp sonradan çıkarsa hemen bildirilmelidir.\n• Bildirmezsen satılanı kabul etmiş sayılırsın.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#ayıplımal",
+    "#satış",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Aldığın üründe kusur çıktı, ne zaman bildirmeli?",
+    "excerpt": "Alıcı, satılanı imkân bulur bulmaz gözden geçirip ayıbı uygun sürede bildirmelidir. (TBK m.223)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Aldığın üründe",
+    "kusur çıktı,",
+    "*ne zaman* bildirmeli?"
+  ],
+  "cover_teaser": "Gözden geçirme ve bildirim külfeti.",
+  "slides": [
+    {
+      "heading": "Gözden geçir, bildir",
+      "body": [
+        "Alıcı, satılanı *imkân bulur bulmaz* gözden geçirip ayıbı *uygun sürede* bildirmelidir."
+      ]
+    },
+    {
+      "heading": "Gizli ayıp",
+      "body": [
+        "Olağan incelemeyle anlaşılamayan ayıp sonradan çıkarsa *hemen* bildirilmelidir.",
+        "Bildirmezsen satılanı *kabul etmiş* sayılırsın."
+      ]
+    }
+  ]
+}

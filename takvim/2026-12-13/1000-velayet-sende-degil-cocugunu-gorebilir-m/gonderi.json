@@ -1,0 +1,48 @@
+{
+  "kicker": "Aile Hukuku",
+  "title_lines": [
+    "Velayet sende değil,",
+    "çocuğunu",
+    "*görebilir misin*?"
+  ],
+  "subtitle": "TMK m.323: Ana ve babadan her biri, çocuk ile uygun kişisel ilişki kurulmasını isteme hakkına sahiptir.",
+  "caption": "Velayet sende değil, çocuğunu görebilir misin? Kişisel ilişki kurma hakkı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Hak\n• Velayeti kendisinde olmayan ana ve baba, çocukla uygun kişisel ilişki kurulmasını isteyebilir.\n\n📌 Sınır\n• Her iki taraf da diğerinin çocukla ilişkisini zedelemekten kaçınmalıdır.\n• Çocuğun huzuru tehlikeye girerse ilişki sınırlanabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#velayet",
+    "#çocukhakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Velayet sende değil, çocuğunu görebilir misin?",
+    "excerpt": "Velayeti kendisinde olmayan ana ve baba, çocukla uygun kişisel ilişki kurulmasını isteyebilir. (TMK m.323)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Velayet sende değil,",
+    "çocuğunu",
+    "*görebilir misin*?"
+  ],
+  "cover_teaser": "Kişisel ilişki kurma hakkı.",
+  "slides": [
+    {
+      "heading": "Hak",
+      "body": [
+        "Velayeti kendisinde olmayan ana ve baba, çocukla *uygun kişisel ilişki* kurulmasını isteyebilir."
+      ]
+    },
+    {
+      "heading": "Sınır",
+      "body": [
+        "Her iki taraf da diğerinin çocukla ilişkisini *zedelemekten kaçınmalıdır*.",
+        "Çocuğun huzuru tehlikeye girerse ilişki sınırlanabilir."
+      ]
+    }
+  ]
+}

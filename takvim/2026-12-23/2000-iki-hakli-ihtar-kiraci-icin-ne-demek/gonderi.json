@@ -1,0 +1,47 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "*İki haklı ihtar*",
+    "kiracı için",
+    "ne demek?"
+  ],
+  "subtitle": "TBK m.352: Bir kira yılında iki haklı ihtara sebep olan kiracıya karşı tahliye davası açılabilir.",
+  "caption": "İki haklı ihtar kiracı için ne demek? Geciken kira ödemelerinin sonucu. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şart\n• Bir kira yılı içinde kirayı ödemediği için iki kez yazılı haklı ihtar almak.\n\n📌 Sonuç\n• Kiraya veren, kira yılının bitiminden itibaren bir ay içinde dava açarak sözleşmeyi sona erdirebilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#ikihaklıihtar",
+    "#tahliye",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İki haklı ihtar kiracı için ne demek?",
+    "excerpt": "Bir kira yılı içinde kirayı ödemediği için iki kez yazılı haklı ihtar almak. (TBK m.352)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*İki haklı ihtar*",
+    "kiracı için",
+    "ne demek?"
+  ],
+  "cover_teaser": "Geciken kira ödemelerinin sonucu.",
+  "slides": [
+    {
+      "heading": "Şart",
+      "body": [
+        "Bir kira yılı içinde kirayı ödemediği için *iki kez yazılı haklı ihtar* almak."
+      ]
+    },
+    {
+      "heading": "Sonuç",
+      "body": [
+        "Kiraya veren, kira yılının bitiminden itibaren *bir ay içinde dava* açarak sözleşmeyi sona erdirebilir."
+      ]
+    }
+  ]
+}

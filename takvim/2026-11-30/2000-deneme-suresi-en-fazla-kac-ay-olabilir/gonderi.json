@@ -1,0 +1,49 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "*Deneme süresi*",
+    "en fazla",
+    "kaç ay olabilir?"
+  ],
+  "subtitle": "İş K. m.15: Deneme süresi en çok iki aydır; toplu iş sözleşmesiyle dört aya kadar uzatılabilir.",
+  "caption": "Deneme süresi en fazla kaç ay olabilir? Deneme süresinde fesih kuralları farklı. 👉 Kaydır, 2 adımda öğren.\n\n📌 Süre\n• Deneme süresi en çok 2 aydır.\n• Toplu iş sözleşmesiyle 4 aya kadar uzatılabilir.\n\n📌 Bu sürede\n• Taraflar bildirim süresi olmadan ve tazminatsız feshedebilir.\n• Çalışılan günlerin ücreti ve diğer hakları saklıdır.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#denemesüresi",
+    "#işhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Deneme süresi en fazla kaç ay olabilir?",
+    "excerpt": "Deneme süresi en çok 2 aydır. (İş K. m.15)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*Deneme süresi*",
+    "en fazla",
+    "kaç ay olabilir?"
+  ],
+  "cover_teaser": "Deneme süresinde fesih kuralları farklı.",
+  "slides": [
+    {
+      "heading": "Süre",
+      "body": [
+        "Deneme süresi *en çok 2 ay*dır.",
+        "Toplu iş sözleşmesiyle *4 aya* kadar uzatılabilir."
+      ]
+    },
+    {
+      "heading": "Bu sürede",
+      "body": [
+        "Taraflar bildirim süresi olmadan ve *tazminatsız* feshedebilir.",
+        "Çalışılan günlerin *ücreti ve diğer hakları* saklıdır."
+      ]
+    }
+  ]
+}

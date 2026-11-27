@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "10 yıllık kiracı",
+    "*sebepsiz*",
+    "çıkarılabilir mi?"
+  ],
+  "subtitle": "TBK m.347: On yıllık uzama sonunda kiraya veren, üç ay önceden bildirimle sözleşmeye son verebilir.",
+  "caption": "10 yıllık kiracı sebepsiz çıkarılabilir mi? On yıllık uzama süresinin ardından kural değişir. 👉 Kaydır, 2 adımda öğren.\n\n📌 10 yıllık uzama sonrası\n• Kiraya veren, sonraki her uzama yılının bitiminden en az 3 ay önce bildirerek sebep göstermeden sona erdirebilir.\n\n📌 Belirsiz süreli kiralar\n• Kiracı her zaman feshedebilir.\n• Kiraya veren, başlangıçtan 10 yıl geçtikten sonra feshedebilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tahliye",
+    "#kirahukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "10 yıllık kiracı sebepsiz çıkarılabilir mi?",
+    "excerpt": "TBK m.347: On yıllık uzama sonunda kiraya veren, üç ay önceden bildirimle sözleşmeye son verebilir.",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "10 yıllık kiracı",
+    "*sebepsiz*",
+    "çıkarılabilir mi?"
+  ],
+  "cover_teaser": "On yıllık uzama süresinin ardından kural değişir.",
+  "slides": [
+    {
+      "heading": "10 yıllık uzama sonrası",
+      "body": [
+        "Kiraya veren, sonraki her uzama yılının bitiminden *en az 3 ay önce* bildirerek sebep göstermeden sona erdirebilir."
+      ]
+    },
+    {
+      "heading": "Belirsiz süreli kiralar",
+      "body": [
+        "Kiracı *her zaman* feshedebilir.",
+        "Kiraya veren, başlangıçtan *10 yıl geçtikten* sonra feshedebilir."
+      ]
+    }
+  ]
+}

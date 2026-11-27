@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "İş sözleşmesi",
+    "*yazılı* olmak",
+    "zorunda mı?"
+  ],
+  "subtitle": "İş K. m.8: Süresi bir yıl ve daha fazla olan iş sözleşmelerinin yazılı yapılması zorunludur.",
+  "caption": "İş sözleşmesi yazılı olmak zorunda mı? Sözleşmenin süresine göre değişiyor. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kural\n• İş sözleşmesi kanunda aksi yoksa özel şekle tabi değildir.\n• Süresi 1 yıl ve daha fazla olanlar yazılı yapılmalıdır.\n\n📌 Yazılı değilse\n• İşveren en geç 2 ay içinde çalışma koşullarını, ücreti ve ödeme dönemini gösteren belge vermelidir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#işsözleşmesi",
+    "#işhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "İş sözleşmesi yazılı olmak zorunda mı?",
+    "excerpt": "İş sözleşmesi kanunda aksi yoksa özel şekle tabi değildir. (İş K. m.8)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "İş sözleşmesi",
+    "*yazılı* olmak",
+    "zorunda mı?"
+  ],
+  "cover_teaser": "Sözleşmenin süresine göre değişiyor.",
+  "slides": [
+    {
+      "heading": "Kural",
+      "body": [
+        "İş sözleşmesi kanunda aksi yoksa *özel şekle tabi değildir*.",
+        "Süresi *1 yıl ve daha fazla* olanlar *yazılı* yapılmalıdır."
+      ]
+    },
+    {
+      "heading": "Yazılı değilse",
+      "body": [
+        "İşveren *en geç 2 ay içinde* çalışma koşullarını, ücreti ve ödeme dönemini gösteren belge vermelidir."
+      ]
+    }
+  ]
+}

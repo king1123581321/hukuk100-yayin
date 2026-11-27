@@ -1,0 +1,48 @@
+{
+  "kicker": "Tüketici Hukuku",
+  "title_lines": [
+    "Sözleşmedeki",
+    "*haksız şart*",
+    "seni bağlar mı?"
+  ],
+  "subtitle": "TKHK m.5: Tüketiciyle yapılan sözleşmelerdeki haksız şartlar kesin olarak hükümsüzdür.",
+  "caption": "Sözleşmedeki haksız şart seni bağlar mı? Okumadan imzaladığın standart maddeler. 👉 Kaydır, 2 adımda öğren.\n\n📌 Haksız şart nedir?\n• Müzakere edilmeden konan ve dürüstlük kuralına aykırı şekilde tüketici aleyhine dengesizlik yaratan şart.\n\n📌 Sonuç\n• Haksız şartlar kesin olarak hükümsüzdür.\n• Sözleşmenin diğer hükümleri geçerliliğini korur.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#haksızşart",
+    "#tüketicihakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Sözleşmedeki haksız şart seni bağlar mı?",
+    "excerpt": "Müzakere edilmeden konan ve dürüstlük kuralına aykırı şekilde tüketici aleyhine dengesizlik yaratan şart. (TKHK m.5)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Sözleşmedeki",
+    "*haksız şart*",
+    "seni bağlar mı?"
+  ],
+  "cover_teaser": "Okumadan imzaladığın standart maddeler.",
+  "slides": [
+    {
+      "heading": "Haksız şart nedir?",
+      "body": [
+        "Müzakere edilmeden konan ve dürüstlük kuralına aykırı şekilde *tüketici aleyhine dengesizlik* yaratan şart."
+      ]
+    },
+    {
+      "heading": "Sonuç",
+      "body": [
+        "Haksız şartlar *kesin olarak hükümsüzdür*.",
+        "Sözleşmenin diğer hükümleri geçerliliğini korur."
+      ]
+    }
+  ]
+}

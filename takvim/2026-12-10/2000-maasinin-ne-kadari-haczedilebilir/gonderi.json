@@ -1,0 +1,48 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Maaşının",
+    "*ne kadarı*",
+    "haczedilebilir?"
+  ],
+  "subtitle": "İş K. m.35 ve İİK m.83: İşçinin aylık ücretinin dörtte birinden fazlası haczedilemez.",
+  "caption": "Maaşının ne kadarı haczedilebilir? Ücretin saklı kısmı korunur. 👉 Kaydır, 2 adımda öğren.\n\n📌 İş Kanunu\n• İşçinin aylık ücretinin dörtte birinden fazlası haczedilemez.\n• Nafaka alacaklarının hakları saklıdır.\n\n📌 İcra ve İflas Kanunu\n• Maaşlar, borçlu ve ailesinin geçimi için gerekli tutar düşüldükten sonra haczolunur; haczolunacak miktar dörtte birden az olamaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#maaşhaczi",
+    "#icra",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Maaşının ne kadarı haczedilebilir?",
+    "excerpt": "İşçinin aylık ücretinin dörtte birinden fazlası haczedilemez. (İş K. m.35 ve İİK m.83)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Maaşının",
+    "*ne kadarı*",
+    "haczedilebilir?"
+  ],
+  "cover_teaser": "Ücretin saklı kısmı korunur.",
+  "slides": [
+    {
+      "heading": "İş Kanunu",
+      "body": [
+        "İşçinin aylık ücretinin *dörtte birinden fazlası* haczedilemez.",
+        "Nafaka alacaklarının hakları saklıdır."
+      ]
+    },
+    {
+      "heading": "İcra ve İflas Kanunu",
+      "body": [
+        "Maaşlar, borçlu ve ailesinin geçimi için gerekli tutar düşüldükten sonra haczolunur; haczolunacak miktar *dörtte birden az olamaz*."
+      ]
+    }
+  ]
+}

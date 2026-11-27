@@ -1,0 +1,49 @@
+{
+  "kicker": "İş Hukuku",
+  "title_lines": [
+    "Haftada",
+    "*en fazla kaç saat*",
+    "çalıştırılabilirsin?"
+  ],
+  "subtitle": "İş K. m.63: Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir.",
+  "caption": "Haftada en fazla kaç saat çalıştırılabilirsin? Kanundaki genel çalışma süresi. 👉 Kaydır, 2 adımda öğren.\n\n📌 Genel kural\n• Çalışma süresi haftada en çok 45 saattir.\n• Aksi kararlaştırılmamışsa günlere eşit bölünür.\n\n📌 Denkleştirme\n• Anlaşmayla farklı dağıtılabilir; ancak günde 11 saati aşamaz.\n• İki aylık ortalama, normal haftalık süreyi aşamaz.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#çalışmasüresi",
+    "#işhukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Haftada en fazla kaç saat çalıştırılabilirsin?",
+    "excerpt": "Çalışma süresi haftada en çok 45 saattir. (İş K. m.63)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Haftada",
+    "*en fazla kaç saat*",
+    "çalıştırılabilirsin?"
+  ],
+  "cover_teaser": "Kanundaki genel çalışma süresi.",
+  "slides": [
+    {
+      "heading": "Genel kural",
+      "body": [
+        "Çalışma süresi haftada *en çok 45 saat*tir.",
+        "Aksi kararlaştırılmamışsa günlere *eşit bölünür*."
+      ]
+    },
+    {
+      "heading": "Denkleştirme",
+      "body": [
+        "Anlaşmayla farklı dağıtılabilir; ancak günde *11 saati* aşamaz.",
+        "İki aylık ortalama, normal haftalık süreyi aşamaz."
+      ]
+    }
+  ]
+}

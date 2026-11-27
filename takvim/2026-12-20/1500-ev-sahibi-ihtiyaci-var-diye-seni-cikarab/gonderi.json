@@ -1,0 +1,48 @@
+{
+  "kicker": "Kira Hukuku",
+  "title_lines": [
+    "Ev sahibi",
+    "*ihtiyacı var* diye",
+    "seni çıkarabilir mi?"
+  ],
+  "subtitle": "TBK m.350: Kiraya veren, gereksinim sebebiyle sözleşmeyi bir ay içinde açacağı davayla sona erdirebilir.",
+  "caption": "Ev sahibi ihtiyacı var diye seni çıkarabilir mi? İhtiyaç sebebi dava yoluyla ileri sürülür. 👉 Kaydır, 2 adımda öğren.\n\n📌 Kimin ihtiyacı?\n• Kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu kişiler için konut ya da işyeri gereksinimi.\n\n📌 Nasıl ve ne zaman?\n• Belirli süreli sözleşmede sürenin sonundan itibaren bir ay içinde açılacak davayla.\n• Esaslı onarım zorunluluğu da bir sebeptir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#tahliye",
+    "#kiracıhakları",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "Ev sahibi ihtiyacı var diye seni çıkarabilir mi?",
+    "excerpt": "Kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu kişiler için konut ya da işyeri gereksinimi. (TBK m.350)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "Ev sahibi",
+    "*ihtiyacı var* diye",
+    "seni çıkarabilir mi?"
+  ],
+  "cover_teaser": "İhtiyaç sebebi dava yoluyla ileri sürülür.",
+  "slides": [
+    {
+      "heading": "Kimin ihtiyacı?",
+      "body": [
+        "Kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu kişiler için *konut ya da işyeri gereksinimi*."
+      ]
+    },
+    {
+      "heading": "Nasıl ve ne zaman?",
+      "body": [
+        "Belirli süreli sözleşmede *sürenin sonundan* itibaren *bir ay içinde* açılacak davayla.",
+        "Esaslı onarım zorunluluğu da bir sebeptir."
+      ]
+    }
+  ]
+}

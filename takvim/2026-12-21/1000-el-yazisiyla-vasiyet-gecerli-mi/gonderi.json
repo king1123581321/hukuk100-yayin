@@ -1,0 +1,48 @@
+{
+  "kicker": "Miras Hukuku",
+  "title_lines": [
+    "*El yazısıyla*",
+    "vasiyet",
+    "geçerli mi?"
+  ],
+  "subtitle": "TMK m.538: El yazılı vasiyetname baştan sona el yazısıyla yazılmalı, tarih gösterilmeli ve imzalanmalıdır.",
+  "caption": "El yazısıyla vasiyet geçerli mi? Şartlarına uyulursa evet. 👉 Kaydır, 2 adımda öğren.\n\n📌 Şartlar\n• Baştan sona mirasbırakanın el yazısıyla yazılmalı.\n• Yıl, ay ve gün gösterilmeli ve imzalanmalı.\n\n📌 Saklama\n• Açık veya kapalı olarak notere, sulh hâkimine veya yetkili memura bırakılabilir.\n\nSomut durumunuz için baroya veya bir avukata başvurun.",
+  "hashtags": [
+    "#hukuk100",
+    "#vasiyetname",
+    "#mirashukuku",
+    "#hukukokuryazarlığı",
+    "#haklarınıbil",
+    "#hukuk"
+  ],
+  "sources": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
+  ],
+  "image_prompt": "",
+  "story": {
+    "hook": "El yazısıyla vasiyet geçerli mi?",
+    "excerpt": "Baştan sona mirasbırakanın el yazısıyla yazılmalı. (TMK m.538)",
+    "cta": "Detaylar yeni gönderide"
+  },
+  "cover_lines": [
+    "*El yazısıyla*",
+    "vasiyet",
+    "geçerli mi?"
+  ],
+  "cover_teaser": "Şartlarına uyulursa evet.",
+  "slides": [
+    {
+      "heading": "Şartlar",
+      "body": [
+        "*Baştan sona* mirasbırakanın el yazısıyla yazılmalı.",
+        "*Yıl, ay ve gün* gösterilmeli ve *imzalanmalı*."
+      ]
+    },
+    {
+      "heading": "Saklama",
+      "body": [
+        "Açık veya kapalı olarak *notere, sulh hâkimine veya yetkili memura* bırakılabilir."
+      ]
+    }
+  ]
+}
