@@ -11,7 +11,9 @@
       "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/03-icerik.png"
     ],
     "story": "takvim/2026-11-28/1000-kira-sozlesmesi-yazili-olmak-zorunda-mi/hikaye.png",
-    "x_len": 179
+    "x_len": 179,
+    "law": "6098",
+    "art": 12
   },
   {
     "date": "2026-11-28",
@@ -25,7 +27,9 @@
       "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/03-icerik.png"
     ],
     "story": "takvim/2026-11-28/1500-aldigin-urun-bozuk-cikti-haklarin-neler/hikaye.png",
-    "x_len": 208
+    "x_len": 208,
+    "law": "6502",
+    "art": 11
   },
   {
     "date": "2026-11-28",
@@ -39,7 +43,9 @@
       "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/03-icerik.png"
     ],
     "story": "takvim/2026-11-28/2000-is-sozlesmesi-yazili-olmak-zorunda-mi/hikaye.png",
-    "x_len": 188
+    "x_len": 188,
+    "law": "4857",
+    "art": 8
   },
   {
     "date": "2026-11-29",
@@ -53,7 +59,9 @@
       "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/03-icerik.png"
     ],
     "story": "takvim/2026-11-29/1000-nisan-bozulunca-hediyeler-geri-istenir-m/hikaye.png",
-    "x_len": 188
+    "x_len": 188,
+    "law": "4721",
+    "art": 122
   },
   {
     "date": "2026-11-29",
@@ -67,7 +75,9 @@
       "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/03-icerik.png"
     ],
     "story": "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/hikaye.png",
-    "x_len": 161
+    "x_len": 161,
+    "law": "5271",
+    "art": 91
   },
   {
     "date": "2026-11-29",
@@ -81,7 +91,9 @@
       "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/03-icerik.png"
     ],
     "story": "takvim/2026-11-29/2000-emniyet-kemeri-arka-koltukta-da-zorunlu-/hikaye.png",
-    "x_len": 207
+    "x_len": 207,
+    "law": "2918",
+    "art": 78
   },
   {
     "date": "2026-11-30",
@@ -95,7 +107,9 @@
       "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/03-icerik.png"
     ],
     "story": "takvim/2026-11-30/1000-kira-her-ay-hangi-gun-odenmeli/hikaye.png",
-    "x_len": 172
+    "x_len": 172,
+    "law": "6098",
+    "art": 314
   },
   {
     "date": "2026-11-30",
@@ -109,7 +123,9 @@
       "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/03-icerik.png"
     ],
     "story": "takvim/2026-11-30/1500-urunun-kusuru-1-5-yil-sonra-cikti-gec-mi/hikaye.png",
-    "x_len": 191
+    "x_len": 191,
+    "law": "6502",
+    "art": 12
   },
   {
     "date": "2026-11-30",
@@ -123,7 +139,9 @@
       "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/03-icerik.png"
     ],
     "story": "takvim/2026-11-30/2000-deneme-suresi-en-fazla-kac-ay-olabilir/hikaye.png",
-    "x_len": 192
+    "x_len": 192,
+    "law": "4857",
+    "art": 15
   },
   {
     "date": "2026-12-01",
@@ -137,7 +155,9 @@
       "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/03-icerik.png"
     ],
     "story": "takvim/2026-12-01/1000-turkiye-de-evlenme-yasi-kac/hikaye.png",
-    "x_len": 147
+    "x_len": 147,
+    "law": "4721",
+    "art": 124
   },
   {
     "date": "2026-12-01",
@@ -151,7 +171,9 @@
       "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-01/1500-ifade-verirken-susma-hakkin-var-mi/hikaye.png",
-    "x_len": 190
+    "x_len": 190,
+    "law": "5271",
+    "art": 147
   },
   {
     "date": "2026-12-01",
@@ -165,7 +187,9 @@
       "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/03-icerik.png"
     ],
     "story": "takvim/2026-12-01/2000-trafik-sigortasi-neden-zorunlu/hikaye.png",
-    "x_len": 173
+    "x_len": 173,
+    "law": "2918",
+    "art": 91
   },
   {
     "date": "2026-12-02",
@@ -179,7 +203,9 @@
       "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/03-icerik.png"
     ],
     "story": "takvim/2026-12-02/1000-kirayi-geciktirdin-ev-sahibi-hemen-cikar/hikaye.png",
-    "x_len": 198
+    "x_len": 198,
+    "law": "6098",
+    "art": 315
   },
   {
     "date": "2026-12-02",
@@ -193,7 +219,9 @@
       "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/03-icerik.png"
     ],
     "story": "takvim/2026-12-02/1500-ikinci-el-urunde-satici-sorumlu-mu/hikaye.png",
-    "x_len": 178
+    "x_len": 178,
+    "law": "6502",
+    "art": 12
   },
   {
     "date": "2026-12-02",
@@ -207,7 +235,9 @@
       "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/03-icerik.png"
     ],
     "story": "takvim/2026-12-02/2000-isten-cikarken-kac-hafta-once-haber-verm/hikaye.png",
-    "x_len": 203
+    "x_len": 203,
+    "law": "4857",
+    "art": 17
   },
   {
     "date": "2026-12-03",
@@ -221,7 +251,9 @@
       "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/03-icerik.png"
     ],
     "story": "takvim/2026-12-03/1000-anlasmali-bosanma-icin-sartlar-neler/hikaye.png",
-    "x_len": 190
+    "x_len": 190,
+    "law": "4721",
+    "art": 166
   },
   {
     "date": "2026-12-03",
@@ -235,7 +267,9 @@
       "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/03-icerik.png"
     ],
     "story": "takvim/2026-12-03/1500-gozaltinda-hukuki-yardim-isteyebilir-mis/hikaye.png",
-    "x_len": 192
+    "x_len": 192,
+    "law": "5271",
+    "art": 147
   },
   {
     "date": "2026-12-03",
@@ -249,7 +283,9 @@
       "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/03-icerik.png"
     ],
     "story": "takvim/2026-12-03/2000-trafik-cezasina-nasil-ve-ne-zaman-itiraz/hikaye.png",
-    "x_len": 204
+    "x_len": 204,
+    "law": "5326",
+    "art": 27
   },
   {
     "date": "2026-12-04",
@@ -263,7 +299,9 @@
       "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/03-icerik.png"
     ],
     "story": "takvim/2026-12-04/1000-evde-sonradan-ariza-cikti-ne-isteyebilir/hikaye.png",
-    "x_len": 206
+    "x_len": 206,
+    "law": "6098",
+    "art": 305
   },
   {
     "date": "2026-12-04",
@@ -277,7 +315,9 @@
       "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/03-icerik.png"
     ],
     "story": "takvim/2026-12-04/1500-yeni-aldigin-evde-kusur-cikti-suren-ne-k/hikaye.png",
-    "x_len": 193
+    "x_len": 193,
+    "law": "6502",
+    "art": 12
   },
   {
     "date": "2026-12-04",
@@ -291,7 +331,9 @@
       "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/03-icerik.png"
     ],
     "story": "takvim/2026-12-04/2000-is-guvencesi-kimleri-kapsiyor/hikaye.png",
-    "x_len": 202
+    "x_len": 202,
+    "law": "4857",
+    "art": 18
   },
   {
     "date": "2026-12-05",
@@ -305,7 +347,9 @@
       "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/03-icerik.png"
     ],
     "story": "takvim/2026-12-05/1000-yoksulluk-nafakasi-kimlere-verilir/hikaye.png",
-    "x_len": 195
+    "x_len": 195,
+    "law": "4721",
+    "art": 175
   },
   {
     "date": "2026-12-05",
@@ -319,7 +363,9 @@
       "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-05/1500-yakalandiginda-ailene-haber-verilir-mi/hikaye.png",
-    "x_len": 177
+    "x_len": 177,
+    "law": "5271",
+    "art": 147
   },
   {
     "date": "2026-12-05",
@@ -333,7 +379,9 @@
       "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/03-icerik.png"
     ],
     "story": "takvim/2026-12-05/2000-bir-kamu-kurumuna-bilgi-sorma-hakkin-var/hikaye.png",
-    "x_len": 159
+    "x_len": 159,
+    "law": "4982",
+    "art": 4
   },
   {
     "date": "2026-12-06",
@@ -347,7 +395,9 @@
       "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/03-icerik.png"
     ],
     "story": "takvim/2026-12-06/1000-ev-sahibi-arizayi-gidermezse-ne-olur/hikaye.png",
-    "x_len": 179
+    "x_len": 179,
+    "law": "6098",
+    "art": 306
   },
   {
     "date": "2026-12-06",
@@ -361,7 +411,9 @@
       "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/03-icerik.png"
     ],
     "story": "takvim/2026-12-06/1500-garanti-suresi-en-az-kac-yil-olmali/hikaye.png",
-    "x_len": 166
+    "x_len": 166,
+    "law": "6502",
+    "art": 56
   },
   {
     "date": "2026-12-06",
@@ -375,7 +427,9 @@
       "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-06/2000-isci-isi-hemen-birakabilir-mi/hikaye.png",
-    "x_len": 187
+    "x_len": 187,
+    "law": "4857",
+    "art": 24
   },
   {
     "date": "2026-12-07",
@@ -389,7 +443,9 @@
       "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/03-icerik.png"
     ],
     "story": "takvim/2026-12-07/1000-esin-aile-konutunu-tek-basina-satabilir-/hikaye.png",
-    "x_len": 180
+    "x_len": 180,
+    "law": "4721",
+    "art": 194
   },
   {
     "date": "2026-12-07",
@@ -403,7 +459,9 @@
       "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/03-icerik.png"
     ],
     "story": "takvim/2026-12-07/1500-sik-yet-icin-ne-kadar-suren-var/hikaye.png",
-    "x_len": 178
+    "x_len": 178,
+    "law": "5237",
+    "art": 73
   },
   {
     "date": "2026-12-07",
@@ -417,7 +475,9 @@
       "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/03-icerik.png"
     ],
     "story": "takvim/2026-12-07/2000-bilgi-edinme-basvurusuna-ne-zaman-cevap-/hikaye.png",
-    "x_len": 197
+    "x_len": 197,
+    "law": "4982",
+    "art": 11
   },
   {
     "date": "2026-12-08",
@@ -431,7 +491,9 @@
       "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-08/1000-ev-sahibi-evi-habersiz-gezdirebilir-mi/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "6098",
+    "art": 319
   },
   {
     "date": "2026-12-08",
@@ -445,7 +507,9 @@
       "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/03-icerik.png"
     ],
     "story": "takvim/2026-12-08/1500-etikette-baska-kasada-baska-fiyat-cikti/hikaye.png",
-    "x_len": 179
+    "x_len": 179,
+    "law": "6502",
+    "art": 54
   },
   {
     "date": "2026-12-08",
@@ -459,7 +523,9 @@
       "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/03-icerik.png"
     ],
     "story": "takvim/2026-12-08/2000-maasin-20-gundur-yatmadi-calismak-zorund/hikaye.png",
-    "x_len": 198
+    "x_len": 198,
+    "law": "4857",
+    "art": 34
   },
   {
     "date": "2026-12-09",
@@ -473,7 +539,9 @@
       "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/03-icerik.png"
     ],
     "story": "takvim/2026-12-09/1000-evlilikte-mal-rejimi-nedir/hikaye.png",
-    "x_len": 153
+    "x_len": 153,
+    "law": "4721",
+    "art": 202
   },
   {
     "date": "2026-12-09",
@@ -487,7 +555,9 @@
       "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-09/1500-hakarette-sik-yet-suresi-degisti-mi/hikaye.png",
-    "x_len": 181
+    "x_len": 181,
+    "law": "5237",
+    "art": 73
   },
   {
     "date": "2026-12-09",
@@ -501,7 +571,9 @@
       "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/03-icerik.png"
     ],
     "story": "takvim/2026-12-09/2000-dilekcene-cevap-verilmiyor-sure-ne-kadar/hikaye.png",
-    "x_len": 188
+    "x_len": 188,
+    "law": "3071",
+    "art": 7
   },
   {
     "date": "2026-12-10",
@@ -515,7 +587,9 @@
       "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/03-icerik.png"
     ],
     "story": "takvim/2026-12-10/1000-komsulari-rahatsiz-eden-kiraci-cikarilab/hikaye.png",
-    "x_len": 203
+    "x_len": 203,
+    "law": "6098",
+    "art": 316
   },
   {
     "date": "2026-12-10",
@@ -529,7 +603,9 @@
       "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-10/1500-sozlesmedeki-haksiz-sart-seni-baglar-mi/hikaye.png",
-    "x_len": 182
+    "x_len": 182,
+    "law": "6502",
+    "art": 5
   },
   {
     "date": "2026-12-10",
@@ -543,7 +619,9 @@
       "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/03-icerik.png"
     ],
     "story": "takvim/2026-12-10/2000-maasinin-ne-kadari-haczedilebilir/hikaye.png",
-    "x_len": 174
+    "x_len": 174,
+    "law": "4857",
+    "art": 35
   },
   {
     "date": "2026-12-11",
@@ -557,7 +635,9 @@
       "takvim/2026-12-11/1000-evlilikte-velayet-kimde/03-icerik.png"
     ],
     "story": "takvim/2026-12-11/1000-evlilikte-velayet-kimde/hikaye.png",
-    "x_len": 155
+    "x_len": 155,
+    "law": "4721",
+    "art": 336
   },
   {
     "date": "2026-12-11",
@@ -571,7 +651,9 @@
       "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/03-icerik.png"
     ],
     "story": "takvim/2026-12-11/1500-uzlastirma-nedir-hangi-suclarda-var/hikaye.png",
-    "x_len": 194
+    "x_len": 194,
+    "law": "5271",
+    "art": 253
   },
   {
     "date": "2026-12-11",
@@ -585,7 +667,9 @@
       "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/03-icerik.png"
     ],
     "story": "takvim/2026-12-11/2000-idareye-karsi-dava-acma-suresi-ne-kadar/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "2577",
+    "art": 7
   },
   {
     "date": "2026-12-12",
@@ -599,7 +683,9 @@
       "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/03-icerik.png"
     ],
     "story": "takvim/2026-12-12/1000-evdeki-kucuk-masraflari-kim-odeyecek/hikaye.png",
-    "x_len": 182
+    "x_len": 182,
+    "law": "6098",
+    "art": 317
   },
   {
     "date": "2026-12-12",
@@ -613,7 +699,9 @@
       "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/03-icerik.png"
     ],
     "story": "takvim/2026-12-12/1500-tuketici-sorununda-nereye-basvurmalisin/hikaye.png",
-    "x_len": 201
+    "x_len": 201,
+    "law": "6502",
+    "art": 68
   },
   {
     "date": "2026-12-12",
@@ -627,7 +715,9 @@
       "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-12/2000-bordro-almak-senin-hakkin-mi/hikaye.png",
-    "x_len": 161
+    "x_len": 161,
+    "law": "4857",
+    "art": 37
   },
   {
     "date": "2026-12-13",
@@ -641,7 +731,9 @@
       "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/03-icerik.png"
     ],
     "story": "takvim/2026-12-13/1000-velayet-sende-degil-cocugunu-gorebilir-m/hikaye.png",
-    "x_len": 202
+    "x_len": 202,
+    "law": "4721",
+    "art": 323
   },
   {
     "date": "2026-12-13",
@@ -655,7 +747,9 @@
       "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/03-icerik.png"
     ],
     "story": "takvim/2026-12-13/1500-mesru-mudafaa-ne-zaman-kabul-edilir/hikaye.png",
-    "x_len": 197
+    "x_len": 197,
+    "law": "5237",
+    "art": 25
   },
   {
     "date": "2026-12-13",
@@ -669,7 +763,9 @@
       "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/03-icerik.png"
     ],
     "story": "takvim/2026-12-13/2000-odeme-emri-geldi-itiraz-icin-kac-gunun-v/hikaye.png",
-    "x_len": 186
+    "x_len": 186,
+    "law": "2004",
+    "art": 62
   },
   {
     "date": "2026-12-14",
@@ -683,7 +779,9 @@
       "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-14/1000-sozlesme-bitmeden-cikarsan-kira-biter-mi/hikaye.png",
-    "x_len": 172
+    "x_len": 172,
+    "law": "6098",
+    "art": 325
   },
   {
     "date": "2026-12-14",
@@ -697,7 +795,9 @@
       "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/03-icerik.png"
     ],
     "story": "takvim/2026-12-14/1500-konut-kredisini-erken-kapatirsan-ne-olur/hikaye.png",
-    "x_len": 185
+    "x_len": 185,
+    "law": "6502",
+    "art": 37
   },
   {
     "date": "2026-12-14",
@@ -711,7 +811,9 @@
       "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/03-icerik.png"
     ],
     "story": "takvim/2026-12-14/2000-fazla-mesai-ne-zaman-baslar-nasil-odenir/hikaye.png",
-    "x_len": 188
+    "x_len": 188,
+    "law": "4857",
+    "art": 41
   },
   {
     "date": "2026-12-15",
@@ -725,7 +827,9 @@
       "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/03-icerik.png"
     ],
     "story": "takvim/2026-12-15/1000-anne-baba-evli-degilse-velayet-kimde-olu/hikaye.png",
-    "x_len": 152
+    "x_len": 152,
+    "law": "4721",
+    "art": 337
   },
   {
     "date": "2026-12-15",
@@ -739,7 +843,9 @@
       "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/03-icerik.png"
     ],
     "story": "takvim/2026-12-15/1500-zorunluluk-h-li-neyi-ifade-eder/hikaye.png",
-    "x_len": 192
+    "x_len": 192,
+    "law": "5237",
+    "art": 25
   },
   {
     "date": "2026-12-15",
@@ -753,7 +859,9 @@
       "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/03-icerik.png"
     ],
     "story": "takvim/2026-12-15/2000-kira-suresi-bitti-sozlesme-kendiliginden/hikaye.png",
-    "x_len": 199
+    "x_len": 199,
+    "law": "6098",
+    "art": 347
   },
   {
     "date": "2026-12-16",
@@ -767,7 +875,9 @@
       "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/03-icerik.png"
     ],
     "story": "takvim/2026-12-16/1000-izin-vermedigin-reklam-sms-leri-gonderil/hikaye.png",
-    "x_len": 202
+    "x_len": 202,
+    "law": "6563",
+    "art": 6
   },
   {
     "date": "2026-12-16",
@@ -781,7 +891,9 @@
       "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/03-icerik.png"
     ],
     "story": "takvim/2026-12-16/1500-fazla-mesai-yerine-izin-alabilir-misin/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "4857",
+    "art": 41
   },
   {
     "date": "2026-12-16",
@@ -795,7 +907,9 @@
       "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/03-icerik.png"
     ],
     "story": "takvim/2026-12-16/2000-mirasta-ilk-sirada-kimler-var/hikaye.png",
-    "x_len": 171
+    "x_len": 171,
+    "law": "4721",
+    "art": 495
   },
   {
     "date": "2026-12-17",
@@ -809,7 +923,9 @@
       "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-17/1000-mesajla-hakaret-de-suc-sayilir-mi/hikaye.png",
-    "x_len": 185
+    "x_len": 185,
+    "law": "5237",
+    "art": 125
   },
   {
     "date": "2026-12-17",
@@ -823,7 +939,9 @@
       "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/03-icerik.png"
     ],
     "story": "takvim/2026-12-17/1500-10-yillik-kiraci-sebepsiz-cikarilabilir-/hikaye.png",
-    "x_len": 195
+    "x_len": 195,
+    "law": "6098",
+    "art": 347
   },
   {
     "date": "2026-12-17",
@@ -837,7 +955,9 @@
       "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/03-icerik.png"
     ],
     "story": "takvim/2026-12-17/2000-reklam-mesajlarini-durdurmak-mumkun-mu/hikaye.png",
-    "x_len": 198
+    "x_len": 198,
+    "law": "6563",
+    "art": 8
   },
   {
     "date": "2026-12-18",
@@ -851,7 +971,9 @@
       "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/03-icerik.png"
     ],
     "story": "takvim/2026-12-18/1000-haftada-en-fazla-kac-saat-calistirilabil/hikaye.png",
-    "x_len": 178
+    "x_len": 178,
+    "law": "4857",
+    "art": 63
   },
   {
     "date": "2026-12-18",
@@ -865,7 +987,9 @@
       "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/03-icerik.png"
     ],
     "story": "takvim/2026-12-18/1500-sag-kalan-esin-miras-payi-ne-kadar/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "4721",
+    "art": 499
   },
   {
     "date": "2026-12-18",
@@ -879,7 +1003,9 @@
       "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/03-icerik.png"
     ],
     "story": "takvim/2026-12-18/2000-tehdit-ne-zaman-suc-olur/hikaye.png",
-    "x_len": 162
+    "x_len": 162,
+    "law": "5237",
+    "art": 106
   },
   {
     "date": "2026-12-19",
@@ -893,7 +1019,9 @@
       "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/03-icerik.png"
     ],
     "story": "takvim/2026-12-19/1000-evden-cikacagini-whatsapp-tan-bildirmek-/hikaye.png",
-    "x_len": 195
+    "x_len": 195,
+    "law": "6098",
+    "art": 348
   },
   {
     "date": "2026-12-19",
@@ -907,7 +1035,9 @@
       "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-19/1500-hafta-tatili-iscinin-hakki-mi/hikaye.png",
-    "x_len": 189
+    "x_len": 189,
+    "law": "4857",
+    "art": 46
   },
   {
     "date": "2026-12-19",
@@ -921,7 +1051,9 @@
       "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-19/2000-seni-mirastan-tamamen-cikarabilirler-mi/hikaye.png",
-    "x_len": 155
+    "x_len": 155,
+    "law": "4721",
+    "art": 506
   },
   {
     "date": "2026-12-20",
@@ -935,7 +1067,9 @@
       "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/03-icerik.png"
     ],
     "story": "takvim/2026-12-20/1000-evine-izinsiz-giren-ne-ceza-alir/hikaye.png",
-    "x_len": 196
+    "x_len": 196,
+    "law": "5237",
+    "art": 116
   },
   {
     "date": "2026-12-20",
@@ -949,7 +1083,9 @@
       "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/03-icerik.png"
     ],
     "story": "takvim/2026-12-20/1500-ev-sahibi-ihtiyaci-var-diye-seni-cikarab/hikaye.png",
-    "x_len": 205
+    "x_len": 205,
+    "law": "6098",
+    "art": 350
   },
   {
     "date": "2026-12-20",
@@ -963,7 +1099,9 @@
       "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/03-icerik.png"
     ],
     "story": "takvim/2026-12-20/2000-bayramda-calisirsan-ne-kazanirsin/hikaye.png",
-    "x_len": 181
+    "x_len": 181,
+    "law": "4857",
+    "art": 47
   },
   {
     "date": "2026-12-21",
@@ -977,7 +1115,9 @@
       "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-21/1000-el-yazisiyla-vasiyet-gecerli-mi/hikaye.png",
-    "x_len": 195
+    "x_len": 195,
+    "law": "4721",
+    "art": 538
   },
   {
     "date": "2026-12-21",
@@ -991,7 +1131,9 @@
       "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/03-icerik.png"
     ],
     "story": "takvim/2026-12-21/1500-konusmalari-gizlice-kaydetmek-suc-mu/hikaye.png",
-    "x_len": 172
+    "x_len": 172,
+    "law": "5237",
+    "art": 133
   },
   {
     "date": "2026-12-21",
@@ -1005,7 +1147,9 @@
       "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/03-icerik.png"
     ],
     "story": "takvim/2026-12-21/2000-ev-satildi-yeni-sahibi-seni-cikarabilir-/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "6098",
+    "art": 351
   },
   {
     "date": "2026-12-22",
@@ -1019,7 +1163,9 @@
       "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/03-icerik.png"
     ],
     "story": "takvim/2026-12-22/1000-ogle-arasi-kac-dakika-olmali/hikaye.png",
-    "x_len": 194
+    "x_len": 194,
+    "law": "4857",
+    "art": 68
   },
   {
     "date": "2026-12-22",
@@ -1033,7 +1179,9 @@
       "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/03-icerik.png"
     ],
     "story": "takvim/2026-12-22/1500-borclu-birinden-miras-kaldi-reddedebilir/hikaye.png",
-    "x_len": 155
+    "x_len": 155,
+    "law": "4721",
+    "art": 605
   },
   {
     "date": "2026-12-22",
@@ -1047,7 +1195,9 @@
       "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/03-icerik.png"
     ],
     "story": "takvim/2026-12-22/2000-kisisel-verileri-izinsiz-kaydetmek-suc-m/hikaye.png",
-    "x_len": 186
+    "x_len": 186,
+    "law": "5237",
+    "art": 135
   },
   {
     "date": "2026-12-23",
@@ -1061,7 +1211,9 @@
       "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/03-icerik.png"
     ],
     "story": "takvim/2026-12-23/1000-imzaladigin-tahliye-taahhudu-ne-anlama-g/hikaye.png",
-    "x_len": 203
+    "x_len": 203,
+    "law": "6098",
+    "art": 352
   },
   {
     "date": "2026-12-23",
@@ -1075,7 +1227,9 @@
       "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/03-icerik.png"
     ],
     "story": "takvim/2026-12-23/1500-gece-vardiyasi-en-fazla-kac-saat-surebil/hikaye.png",
-    "x_len": 165
+    "x_len": 165,
+    "law": "4857",
+    "art": 69
   },
   {
     "date": "2026-12-23",
@@ -1089,7 +1243,9 @@
       "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/03-icerik.png"
     ],
     "story": "takvim/2026-12-23/2000-iki-hakli-ihtar-kiraci-icin-ne-demek/hikaye.png",
-    "x_len": 193
+    "x_len": 193,
+    "law": "6098",
+    "art": 352
   },
   {
     "date": "2026-12-24",
@@ -1103,7 +1259,9 @@
       "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/03-icerik.png"
     ],
     "story": "takvim/2026-12-24/1000-kiraci-aidattan-sorumlu-mu/hikaye.png",
-    "x_len": 175
+    "x_len": 175,
+    "law": "634",
+    "art": 22
   },
   {
     "date": "2026-12-24",
@@ -1117,7 +1275,9 @@
       "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/03-icerik.png"
     ],
     "story": "takvim/2026-12-24/1500-dogum-izni-toplam-kac-hafta/hikaye.png",
-    "x_len": 202
+    "x_len": 202,
+    "law": "4857",
+    "art": 74
   },
   {
     "date": "2026-12-24",
@@ -1131,7 +1291,9 @@
       "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/03-icerik.png"
     ],
     "story": "takvim/2026-12-24/2000-odenmemis-kira-kac-yil-sonra-istenemez/hikaye.png",
-    "x_len": 184
+    "x_len": 184,
+    "law": "6098",
+    "art": 147
   },
   {
     "date": "2026-12-25",
@@ -1145,7 +1307,9 @@
       "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/03-icerik.png"
     ],
     "story": "takvim/2026-12-25/1000-bir-alacak-sonsuza-kadar-istenebilir-mi/hikaye.png",
-    "x_len": 176
+    "x_len": 176,
+    "law": "6098",
+    "art": 146
   },
   {
     "date": "2026-12-25",
@@ -1159,7 +1323,9 @@
       "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/03-icerik.png"
     ],
     "story": "takvim/2026-12-25/1500-dogumdan-sonra-yarim-gun-calisabilir-mis/hikaye.png",
-    "x_len": 211
+    "x_len": 211,
+    "law": "4857",
+    "art": 74
   },
   {
     "date": "2026-12-25",
@@ -1173,7 +1339,9 @@
       "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/03-icerik.png"
     ],
     "story": "takvim/2026-12-25/2000-ugradigin-zarar-icin-ne-kadar-suren-var/hikaye.png",
-    "x_len": 200
+    "x_len": 200,
+    "law": "6098",
+    "art": 72
   },
   {
     "date": "2026-12-26",
@@ -1187,7 +1355,9 @@
       "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/03-icerik.png"
     ],
     "story": "takvim/2026-12-26/1000-birine-kefil-olmadan-once-neye-dikkat-et/hikaye.png",
-    "x_len": 193
+    "x_len": 193,
+    "law": "6098",
+    "art": 583
   },
   {
     "date": "2026-12-26",
@@ -1201,7 +1371,9 @@
       "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/03-icerik.png"
     ],
     "story": "takvim/2026-12-26/1500-isvereni-dava-etmeden-once-nereye-gitmel/hikaye.png",
-    "x_len": 209
+    "x_len": 209,
+    "law": "7036",
+    "art": 3
   },
   {
     "date": "2026-12-26",
@@ -1215,7 +1387,9 @@
       "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/03-icerik.png"
     ],
     "story": "takvim/2026-12-26/2000-evli-biri-esine-sormadan-kefil-olabilir-/hikaye.png",
-    "x_len": 177
+    "x_len": 177,
+    "law": "6098",
+    "art": 584
   },
   {
     "date": "2026-12-27",
@@ -1229,7 +1403,9 @@
       "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/03-icerik.png"
     ],
     "story": "takvim/2026-12-27/1000-kiraladigin-eve-tadilat-yapabilir-misin/hikaye.png",
-    "x_len": 188
+    "x_len": 188,
+    "law": "6098",
+    "art": 321
   },
   {
     "date": "2026-12-27",
@@ -1243,7 +1419,9 @@
       "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/03-icerik.png"
     ],
     "story": "takvim/2026-12-27/1500-ev-sahibi-oturdugun-evde-tadilat-yapabil/hikaye.png",
-    "x_len": 196
+    "x_len": 196,
+    "law": "6098",
+    "art": 320
   },
   {
     "date": "2026-12-27",
@@ -1257,6 +1435,8 @@
       "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/03-icerik.png"
     ],
     "story": "takvim/2026-12-27/2000-aldigin-urunde-kusur-cikti-ne-zaman-bild/hikaye.png",
-    "x_len": 178
+    "x_len": 178,
+    "law": "6098",
+    "art": 223
   }
 ]
