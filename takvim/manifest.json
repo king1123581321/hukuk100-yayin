@@ -1221,23 +1221,6 @@
   },
   {
     "date": "2026-12-29",
-    "time": "15:00",
-    "tz": "Europe/Istanbul",
-    "title": "Gözaltı en fazla ne kadar sürer?",
-    "dir": "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer",
-    "images": [
-      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/01-kapak.png",
-      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/02-icerik.png",
-      "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/03-icerik.png"
-    ],
-    "story": "takvim/2026-11-29/1500-gozalti-en-fazla-ne-kadar-surer/hikaye.png",
-    "x_len": 161,
-    "law": "5271",
-    "art": 91,
-    "orijinal_tarih": "2026-11-29 15:00"
-  },
-  {
-    "date": "2026-12-29",
     "time": "20:00",
     "tz": "Europe/Istanbul",
     "title": "Emniyet kemeri arka koltukta da zorunlu mu?",
